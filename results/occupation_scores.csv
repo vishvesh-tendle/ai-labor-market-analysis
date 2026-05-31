@@ -1,0 +1,757 @@
+soc,Title,ai_usage,ai_usage_share,wage,zone,auto_risk,JobName
+11-1011.00,Chief Executives,0.3829266068194545,0.31617687401228345,189600.0,5.0,1.5,Chief Executives
+11-1011.03,Chief Sustainability Officers,0.006514573100024601,0.005378987308817224,189600.0,5.0,,Chief Sustainability Officers
+11-1021.00,General and Operations Managers,0.12429805474847211,0.10263107785223488,100930.0,4.0,16.0,General and Operations Managers
+11-1031.00,Legislators,0.031400242342119,0.02592671882849937,24670.0,4.0,,Legislators
+11-2011.00,Advertising and Promotions Managers,0.1936131125327353,0.15986350281805134,117130.0,4.0,4.0,Advertising and Promotions Managers
+11-2011.01,Green Marketers,0.1070995817644066,0.08843055135695696,117130.0,,,Green Marketers
+11-2021.00,Marketing Managers,0.1300308790764936,0.10736458668399393,134290.0,4.0,1.4,Marketing Managers
+11-2022.00,Sales Managers,0.0377845239801433,0.031198126391140408,124220.0,4.0,1.3,Sales Managers
+11-2031.00,Public Relations and Fundraising Managers,0.2455994058709329,0.20278782154241387,114800.0,4.0,1.5,Public Relations and Fundraising Managers
+11-3011.00,Administrative Services Managers,0.0020846633920079,0.0017212759388215348,96180.0,3.0,73.0,Administrative Services Managers
+11-3021.00,Computer and Information Systems Managers,0.1442326484345477,0.11909077901721585,142530.0,4.0,4.0,Computer and Information Systems Managers
+11-3031.01,Treasurers and Controllers,0.0823442039843125,0.06799039958345099,127990.0,5.0,,Treasurers and Controllers
+11-3031.02,"Financial Managers, Branch or Department",0.1736785188466595,0.1434038016530702,127990.0,4.0,,"Financial Managers, Branch or Department"
+11-3051.00,Industrial Production Managers,0.0144623522820549,0.011941351825574474,103380.0,4.0,3.0,Industrial Production Managers
+11-3051.01,Quality Control Systems Managers,0.0097718596500369,0.008068480963225835,103380.0,4.0,,Quality Control Systems Managers
+11-3051.02,Geothermal Production Managers,0.0063842816380242,0.005271407562640954,103380.0,3.0,,Geothermal Production Managers
+11-3051.04,Biomass Power Plant Managers,0.0130291462000495,0.010757974617634695,103380.0,4.0,,Biomass Power Plant Managers
+11-3061.00,Purchasing Managers,0.0338757801201286,0.027970734005850127,118940.0,4.0,3.0,Purchasing Managers
+11-3071.01,Transportation Managers,0.0553738713502102,0.04572139212494731,94730.0,4.0,,Transportation Managers
+11-3071.02,Storage and Distribution Managers,0.019543719300074203,0.016136961926452004,94730.0,4.0,,Storage and Distribution Managers
+11-3071.03,Logistics Managers,0.06527602246224751,0.05389745283434942,94730.0,4.0,,Logistics Managers
+11-3111.00,Compensation and Benefits Managers,0.0908131490143446,0.07498308308491348,121010.0,4.0,96.0,Compensation and Benefits Managers
+11-3121.00,Human Resources Managers,0.0558950371982122,0.046151711109652716,113300.0,4.0,0.6,Human Resources Managers
+11-3131.00,Training and Development Managers,0.060585529830229905,0.05002458197200111,111340.0,4.0,0.6,Training and Development Managers
+11-9013.01,Nursery and Greenhouse Managers,0.0241039204700914,0.01990225304262404,67950.0,3.0,,Nursery and Greenhouse Managers
+11-9013.02,Farm and Ranch Managers,0.020586050996078,0.016997599895862643,67950.0,4.0,,Farm and Ranch Managers
+11-9013.03,Aquacultural Managers,0.0099021511120376,0.008176060709402352,67950.0,4.0,,Aquacultural Managers
+11-9021.00,Construction Managers,0.0891193600083382,0.07358454638462099,93370.0,4.0,7.0,Construction Managers
+11-9031.00,"Education Administrators, Preschool and Childcare Center/Program",0.1338093314745082,0.11048439932310816,47940.0,4.0,1.5,"Education Administrators, Preschool and Childcare Center/Program"
+11-9032.00,"Education Administrators, Elementary and Secondary School",0.4373884379356615,0.36114520791399657,95310.0,5.0,0.5,"Education Administrators, Elementary and Secondary School"
+11-9033.00,"Education Administrators, Postsecondary",0.0525074591861992,0.043354637709067584,94340.0,5.0,1.0,"Education Administrators, Postsecondary"
+11-9039.01,Distance Learning Coordinators,0.0333546142721267,0.027540415021144803,82850.0,5.0,,Distance Learning Coordinators
+11-9039.02,Fitness and Wellness Coordinators,0.062409610298236905,0.05153069841847002,82850.0,4.0,,Fitness and Wellness Coordinators
+11-9041.00,Architectural and Engineering Managers,0.11765319018644681,0.09714451079724115,140760.0,5.0,1.7,Architectural and Engineering Managers
+11-9041.01,Biofuels/Biodiesel Technology and Product Development Managers,0.0041693267840157994,0.0034425518776430688,140760.0,4.0,,Biofuels/Biodiesel Technology and Product Development Managers
+11-9051.00,Food Service Managers,0.0230615887740875,0.019041615073213315,54240.0,2.0,8.0,Food Service Managers
+11-9061.00,Funeral Service Managers,0.0850803246863231,0.07024957425315445,79180.0,3.0,,Funeral Service Managers
+11-9071.00,Gaming Managers,0.0085992364920326,0.007100263247638841,74700.0,3.0,9.0,Gaming Managers
+11-9081.00,Lodging Managers,0.0276217899441046,0.022806906189385273,53390.0,4.0,0.4,Lodging Managers
+11-9111.00,Medical and Health Services Managers,0.0673606858542555,0.05561872877317103,99730.0,5.0,0.7,Medical and Health Services Managers
+11-9121.00,Natural Sciences Managers,0.05797970059022,0.04787298704847417,123860.0,5.0,1.8,Natural Sciences Managers
+11-9121.01,Clinical Research Coordinators,0.092506938020351,0.07638161978520595,123860.0,4.0,,Clinical Research Coordinators
+11-9121.02,Water Resource Specialists,0.0127685632760483,0.010542815125281829,123860.0,4.0,,Water Resource Specialists
+11-9141.00,"Property, Real Estate, and Community Association Managers",0.0788263345102989,0.06508574643668943,58340.0,4.0,81.0,"Property, Real Estate, and Community Association Managers"
+11-9151.00,Social and Community Service Managers,0.0214980912300815,0.0177506581190971,65320.0,4.0,0.7,Social and Community Service Managers
+11-9161.00,Emergency Management Directors,0.0072963218720276,0.00602446578587533,74420.0,4.0,0.3,Emergency Management Directors
+11-9199.01,Regulatory Affairs Managers,0.1069692903024063,0.08832297161078077,107480.0,4.0,,Regulatory Affairs Managers
+11-9199.02,Compliance Managers,0.0336151971961275,0.02775557451349734,107480.0,4.0,,Compliance Managers
+11-9199.03,Investment Fund Managers,0.1589555836406036,0.13124729033514304,107480.0,5.0,,Investment Fund Managers
+11-9199.04,Supply Chain Managers,0.022931297312086898,0.01893403532703688,107480.0,4.0,,Supply Chain Managers
+11-9199.07,Security Managers,0.5206446821539779,0.4298886657206823,107480.0,4.0,,Security Managers
+11-9199.08,Loss Prevention Managers,0.0629307761462391,0.05196101740317558,107480.0,4.0,,Loss Prevention Managers
+11-9199.09,Wind Energy Operations Managers,0.0088598194160336,0.007315422739991543,107480.0,4.0,,Wind Energy Operations Managers
+11-9199.10,Wind Energy Project Managers,0.0147229352060558,0.012156511317927094,107480.0,4.0,,Wind Energy Project Managers
+13-1011.00,"Agents and Business Managers of Artists, Performers, and Athletes",0.1190863962684523,0.098327888005181,66040.0,4.0,24.0,"Agents and Business Managers of Artists, Performers, and Athletes"
+13-1021.00,"Buyers and Purchasing Agents, Farm Products",0.0083386535680316,0.006885103755286139,62750.0,4.0,87.0,"Buyers and Purchasing Agents, Farm Products"
+13-1022.00,"Wholesale and Retail Buyers, Except Farm Products",0.024885669242094403,0.020547731519682148,62750.0,3.0,29.0,"Wholesale and Retail Buyers, Except Farm Products"
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",0.0667092285442532,0.05508083004228943,62750.0,4.0,77.0,"Purchasing Agents, Except Wholesale, Retail, and Farm Products"
+13-1031.01,"Claims Examiners, Property and Casualty Insurance",0.008338653568031599,0.0068851037552861375,65900.0,4.0,,"Claims Examiners, Property and Casualty Insurance"
+13-1031.02,"Insurance Adjusters, Examiners, and Investigators",0.0162864327500618,0.013447468272043307,65900.0,4.0,,"Insurance Adjusters, Examiners, and Investigators"
+13-1032.00,"Insurance Appraisers, Auto Damage",0.0020846633920079,0.0017212759388215348,62520.0,3.0,98.0,"Insurance Appraisers, Auto Damage"
+13-1041.01,Environmental Compliance Inspectors,0.0042996182460163,0.0035501316238194204,68860.0,4.0,,Environmental Compliance Inspectors
+13-1041.02,Licensing Examiners and Inspectors,0.0165470156740627,0.013662627764395925,68860.0,3.0,,Licensing Examiners and Inspectors
+13-1041.03,Equal Opportunity Representatives and Officers,0.0237130460840898,0.019579513804094905,68860.0,4.0,,Equal Opportunity Representatives and Officers
+13-1041.04,Government Property Inspectors and Investigators,0.0444293885421688,0.036684693446134314,68860.0,3.0,,Government Property Inspectors and Investigators
+13-1041.06,Coroners,0.0026058292400099,0.0021515949235269387,68860.0,3.0,,Coroners
+13-1041.07,Regulatory Affairs Specialists,0.086643822230329,0.07154053120727058,68860.0,4.0,,Regulatory Affairs Specialists
+13-1051.00,Cost Estimators,0.0217586741540825,0.017965817611449802,64040.0,4.0,57.0,Cost Estimators
+13-1071.00,Human Resources Specialists,0.1417571106565382,0.11704676383986518,60880.0,4.0,,Human Resources Specialists
+13-1075.00,Labor Relations Specialists,0.0261885838620993,0.021623528981445577,67790.0,4.0,,Labor Relations Specialists
+13-1081.00,Logisticians,0.0833865356803163,0.06885103755286164,74600.0,4.0,1.2,Logisticians
+13-1081.01,Logistics Engineers,0.1055360842204004,0.08713959440284057,74600.0,4.0,,Logistics Engineers
+13-1081.02,Logistics Analysts,0.1291188388424901,0.10661152846075946,74600.0,4.0,,Logistics Analysts
+13-1111.00,Management Analysts,0.214590037914815,0.17718384195244322,83610.0,5.0,13.0,Management Analysts
+13-1121.00,"Meeting, Convention, and Event Planners",0.070357389480267,0.058093062935227105,49370.0,4.0,4.0,"Meeting, Convention, and Event Planners"
+13-1131.00,Fundraisers,0.0620187359122353,0.05120795917994088,56950.0,4.0,,Fundraisers
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",0.42670453805162123,0.35232366872753634,63000.0,4.0,47.0,"Compensation, Benefits, and Job Analysis Specialists"
+13-1151.00,Training and Development Specialists,0.060064363982228,0.04959426298729579,60870.0,4.0,1.4,Training and Development Specialists
+13-1161.00,Market Research Analysts and Marketing Specialists,0.27452411043504293,0.226670525193563,63120.0,4.0,61.0,Market Research Analysts and Marketing Specialists
+13-1199.01,Energy Auditors,0.013810894972052401,0.01140345309469272,70530.0,3.0,,Energy Auditors
+13-1199.02,Security Management Specialists,0.4944560982918784,0.4082651367392366,70530.0,4.0,,Security Management Specialists
+13-1199.03,Customs Brokers,0.0364816093601383,0.030122328929376895,70530.0,3.0,,Customs Brokers
+13-1199.04,Business Continuity Planners,0.1184349389584497,0.09778998927429917,70530.0,4.0,,Business Continuity Planners
+13-1199.05,Sustainability Specialists,0.0354392776641344,0.029261690959966172,70530.0,4.0,,Sustainability Specialists
+13-1199.06,Online Merchants,0.2127659574468077,0.17567772550597405,70530.0,4.0,,Online Merchants
+13-2011.01,Accountants,0.3990827481075161,0.3295167625381506,70500.0,4.0,,Accountants
+13-2011.02,Auditors,0.1592161665646047,0.1314624498274958,70500.0,4.0,,Auditors
+13-2021.01,Assessors,0.022801005850086598,0.018826455580860692,54980.0,3.0,,Assessors
+13-2021.02,"Appraisers, Real Estate",0.023973629008090698,0.01979467329644752,54980.0,4.0,,"Appraisers, Real Estate"
+13-2031.00,Budget Analysts,0.029185287488110702,0.02409786314350157,76220.0,4.0,94.0,Budget Analysts
+13-2041.00,Credit Analysts,0.021628382692082,0.017858237865273453,71520.0,4.0,98.0,Credit Analysts
+13-2051.00,Financial Analysts,0.2918528748811084,0.24097863143501683,85660.0,4.0,23.0,Financial Analysts
+13-2052.00,Personal Financial Advisors,0.2600617581529878,0.21472917336798836,88890.0,4.0,58.0,Personal Financial Advisors
+13-2053.00,Insurance Underwriters,0.0153743925160582,0.012694410048808766,69380.0,4.0,99.0,Insurance Underwriters
+13-2061.00,Financial Examiners,0.0841682844523197,0.06949651602992007,80180.0,4.0,17.0,Financial Examiners
+13-2071.00,Credit Counselors,0.4874203593438518,0.4024558304457139,45180.0,4.0,4.0,Credit Counselors
+13-2071.01,Loan Counselors,0.1089236622324134,0.0899366678034257,45180.0,4.0,,Loan Counselors
+13-2072.00,Loan Officers,0.0866438222303289,0.0715405312072705,63040.0,3.0,98.0,Loan Officers
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",0.0384359812901457,0.03173602512202208,54440.0,3.0,93.0,"Tax Examiners and Collectors, and Revenue Agents"
+13-2082.00,Tax Preparers,0.11635027556644191,0.09606871333547773,39390.0,3.0,99.0,Tax Preparers
+13-2099.01,Financial Quantitative Analysts,0.413545100389571,0.34145811436372514,70280.0,5.0,,Financial Quantitative Analysts
+13-2099.02,Risk Management Specialists,0.1336790400125074,0.11037681957693159,70280.0,4.0,,Risk Management Specialists
+13-2099.03,Investment Underwriters,0.189052911362718,0.15609821170187924,70280.0,,,Investment Underwriters
+13-2099.04,"Fraud Examiners, Investigators and Analysts",0.069575640708264,0.05744758445816899,70280.0,4.0,,"Fraud Examiners, Investigators and Analysts"
+15-1111.00,Computer and Information Research Scientists,0.6033797605242927,0.49820180454266294,118370.0,5.0,1.5,Computer and Information Research Scientists
+15-1121.00,Computer Systems Analysts,2.2922176909747103,1.8926504744804733,88740.0,4.0,0.7,Computer Systems Analysts
+15-1121.01,Informatics Nurse Specialists,0.1954371930007422,0.16136961926452018,88740.0,4.0,,Informatics Nurse Specialists
+15-1122.00,Information Security Analysts,0.1876197052807127,0.15491483449393953,98350.0,4.0,21.0,Information Security Analysts
+15-1131.00,Computer Programmers,6.128258915193287,5.060013361404483,84280.0,4.0,48.0,Computer Programmers
+15-1132.00,"Software Developers, Applications",3.563601777175541,2.9424136376692673,103620.0,4.0,4.0,"Software Developers, Applications"
+15-1133.00,"Software Developers, Systems Software",5.447616317702701,4.498016767379245,110000.0,4.0,13.0,"Software Developers, Systems Software"
+15-1134.00,Web Developers,2.754231215228465,2.274128254421799,69430.0,3.0,21.0,Web Developers
+15-1141.00,Database Administrators,1.177443942098474,0.9721981661956478,90070.0,4.0,3.0,Database Administrators
+15-1142.00,Network and Computer Systems Administrators,1.6970462925564485,1.40122619394692,82050.0,4.0,3.0,Network and Computer Systems Administrators
+15-1143.00,Computer Network Architects,0.1906164089067234,0.15738916865599495,109020.0,4.0,21.0,Computer Network Architects
+15-1143.01,Telecommunications Engineering Specialists,0.1679456945186377,0.1386702928213109,109020.0,3.0,,Telecommunications Engineering Specialists
+15-1151.00,Computer User Support Specialists,0.2057302184987813,0.16986841921245155,50980.0,3.0,,Computer User Support Specialists
+15-1152.00,Computer Network Support Specialists,0.3323735195632624,0.27443593249586073,62770.0,4.0,,Computer Network Support Specialists
+15-1199.01,Software Quality Assurance Engineers and Testers,2.730778752068377,2.2547639001100577,90270.0,4.0,,Software Quality Assurance Engineers and Testers
+15-1199.02,Computer Systems Engineers/Architects,0.9262420033615187,0.7647844155676503,90270.0,4.0,,Computer Systems Engineers/Architects
+15-1199.03,Web Administrators,1.1508644838503728,0.9502518979756729,90270.0,4.0,,Web Administrators
+15-1199.04,Geospatial Information Scientists and Technologists,0.2091177965107944,0.1726654926130368,90270.0,4.0,,Geospatial Information Scientists and Technologists
+15-1199.05,Geographic Information Systems Technicians,0.0587614493622228,0.04851846552553211,90270.0,4.0,,Geographic Information Systems Technicians
+15-1199.06,Database Architects,1.2244791598806521,1.0110344545653087,90270.0,4.0,,Database Architects
+15-1199.07,Data Warehousing Specialists,1.7145053484645143,1.41564187993455,90270.0,4.0,,Data Warehousing Specialists
+15-1199.08,Business Intelligence Analysts,0.5435759794660651,0.4488227010477194,90270.0,4.0,,Business Intelligence Analysts
+15-1199.09,Information Technology Project Managers,0.0510742531041939,0.042171260501127884,90270.0,4.0,,Information Technology Project Managers
+15-1199.10,Search Marketing Strategists,0.383708355591457,0.3168223524893411,90270.0,4.0,,Search Marketing Strategists
+15-1199.11,Video Game Designers,0.5829240009902148,0.4813117843929764,90270.0,4.0,,Video Game Designers
+15-1199.12,Document Management Specialists,0.3314614793292589,0.27368287427262633,90270.0,4.0,,Document Management Specialists
+15-2011.00,Actuaries,0.0644942736902447,0.05325197435729147,102880.0,4.0,21.0,Actuaries
+15-2021.00,Mathematicians,0.3627314302093781,0.2995020133549499,101900.0,5.0,5.0,Mathematicians
+15-2031.00,Operations Research Analysts,0.7228570311787464,0.596852431786373,83390.0,5.0,4.0,Operations Research Analysts
+15-2041.00,Statisticians,0.6827272608825938,0.563717869964058,87780.0,5.0,22.0,Statisticians
+15-2041.01,Biostatisticians,0.2965433675131265,0.24485150229736555,87780.0,5.0,,Biostatisticians
+15-2041.02,Clinical Data Managers,0.3102239710231783,0.2561473756458818,87780.0,4.0,,Clinical Data Managers
+15-2091.00,Mathematical Technicians,0.2566741801409751,0.21193209996740345,57190.0,4.0,99.0,Mathematical Technicians
+17-1011.00,"Architects, Except Landscape and Naval",0.0901616917043422,0.0744451843540318,79380.0,4.0,1.8,"Architects, Except Landscape and Naval"
+17-1012.00,Landscape Architects,0.0668395200062537,0.05518840978846579,68230.0,4.0,5.0,Landscape Architects
+17-1021.00,Cartographers and Photogrammetrists,0.0264491667861004,0.02183868847379836,64430.0,4.0,88.0,Cartographers and Photogrammetrists
+17-1022.00,Surveyors,0.0254068350900964,0.020978050504387554,62580.0,4.0,38.0,Surveyors
+17-2011.00,Aerospace Engineers,0.032703156962124,0.027002516290262884,115220.0,4.0,1.7,Aerospace Engineers
+17-2021.00,Agricultural Engineers,0.0273612070201039,0.022591746697032816,77110.0,4.0,49.0,Agricultural Engineers
+17-2031.00,Biomedical Engineers,0.034527237430131,0.0285086327367318,88550.0,4.0,4.0,Biomedical Engineers
+17-2041.00,Chemical Engineers,0.0255371265520969,0.021085630250563904,104910.0,4.0,1.7,Chemical Engineers
+17-2051.00,Civil Engineers,0.0156349754400592,0.012909569541161469,86640.0,4.0,1.9,Civil Engineers
+17-2051.01,Transportation Engineers,0.0613672786022327,0.05067006044905904,86640.0,4.0,,Transportation Engineers
+17-2061.00,Computer Hardware Engineers,0.7784914854529581,0.6427889834036734,114600.0,4.0,22.0,Computer Hardware Engineers
+17-2071.00,Electrical Engineers,0.1113992000104229,0.09198068298077637,96640.0,4.0,10.0,Electrical Engineers
+17-2072.00,"Electronics Engineers, Except Computer",0.07179059556227249,0.05927644014316696,102700.0,4.0,3.0,"Electronics Engineers, Except Computer"
+17-2072.01,Radio Frequency Identification Device Specialists,0.009771859650037,0.008068480963225919,102700.0,4.0,,Radio Frequency Identification Device Specialists
+17-2081.00,Environmental Engineers,0.0123776888900469,0.010220075886752857,87620.0,5.0,1.8,Environmental Engineers
+17-2081.01,Water/Wastewater Engineers,0.0187619705280711,0.01549148344939381,87620.0,4.0,,Water/Wastewater Engineers
+17-2111.01,Industrial Safety and Health Engineers,0.0048207840940183,0.003980450608524825,89130.0,4.0,,Industrial Safety and Health Engineers
+17-2111.02,Fire-Prevention and Protection Engineers,0.0024755377780094,0.002044015177350588,89130.0,4.0,,Fire-Prevention and Protection Engineers
+17-2111.03,Product Safety Engineers,0.0024755377780094,0.002044015177350588,89130.0,4.0,,Product Safety Engineers
+17-2112.00,Industrial Engineers,0.029967036260113402,0.02474334162055943,87040.0,4.0,3.0,Industrial Engineers
+17-2112.01,Human Factors Engineers and Ergonomists,0.204036429492775,0.1684698825121592,87040.0,5.0,,Human Factors Engineers and Ergonomists
+17-2121.01,Marine Engineers,0.032181991114122,0.026572197305557474,92560.0,4.0,,Marine Engineers
+17-2131.00,Materials Engineers,0.0057328243280217,0.0047335088317592006,92390.0,4.0,2.0,Materials Engineers
+17-2141.00,Mechanical Engineers,0.0278823728681056,0.023022065681737973,87370.0,4.0,1.1,Mechanical Engineers
+17-2141.01,Fuel Cell Engineers,0.0058631157900222,0.0048410885779355504,87370.0,5.0,,Fuel Cell Engineers
+17-2141.02,Automotive Engineers,0.12143164258446129,0.10026432343635532,87370.0,4.0,,Automotive Engineers
+17-2161.00,Nuclear Engineers,0.1795416346366819,0.14824489023100593,107600.0,4.0,7.0,Nuclear Engineers
+17-2171.00,Petroleum Engineers,0.0019543719300074,0.0016136961926451836,137170.0,4.0,16.0,Petroleum Engineers
+17-2199.01,Biochemical Engineers,0.0749175906502842,0.06185835405139914,96980.0,4.0,,Biochemical Engineers
+17-2199.02,Validation Engineers,0.0317911167281208,0.026249458067028674,96980.0,4.0,,Validation Engineers
+17-2199.03,Energy Engineers,0.1375877838725224,0.11360421196222212,96980.0,4.0,,Energy Engineers
+17-2199.04,Manufacturing Engineers,0.0122473974280465,0.010112496140576589,96980.0,4.0,,Manufacturing Engineers
+17-2199.05,Mechatronics Engineers,0.0555041628122104,0.045828971871123406,96980.0,4.0,,Mechatronics Engineers
+17-2199.06,Microsystems Engineers,0.1197378535784544,0.09886578673606243,96980.0,5.0,,Microsystems Engineers
+17-2199.07,Photonics Engineers,0.4613620669437527,0.3809398812104445,96980.0,4.0,,Photonics Engineers
+17-2199.08,Robotics Engineers,0.0712694297142704,0.05884612115846148,96980.0,4.0,,Robotics Engineers
+17-2199.09,Nanosystems Engineers,0.0671001029302547,0.05540356928081849,96980.0,5.0,,Nanosystems Engineers
+17-2199.10,Wind Energy Engineers,0.0028664121640108,0.0023667544158795586,96980.0,4.0,,Wind Energy Engineers
+17-3011.01,Architectural Drafters,0.020586050996078,0.016997599895862643,54920.0,4.0,,Architectural Drafters
+17-3011.02,Civil Drafters,0.0088598194160336,0.007315422739991543,54920.0,3.0,,Civil Drafters
+17-3012.01,Electronic Drafters,0.052507459186199305,0.043354637709067674,60070.0,3.0,,Electronic Drafters
+17-3012.02,Electrical Drafters,0.044950554390170594,0.037115012430839554,60070.0,3.0,,Electrical Drafters
+17-3013.00,Mechanical Drafters,0.027491498482104297,0.022699326443209083,55920.0,3.0,68.0,Mechanical Drafters
+17-3021.00,Aerospace Engineering and Operations Technicians,0.0019543719300074,0.0016136961926451836,67010.0,3.0,48.0,Aerospace Engineering and Operations Technicians
+17-3022.00,Civil Engineering Technicians,0.2676186629490166,0.22096879864621652,52580.0,3.0,75.0,Civil Engineering Technicians
+17-3023.01,Electronics Engineering Technicians,0.163515784810621,0.13501258145131526,64330.0,3.0,,Electronics Engineering Technicians
+17-3023.03,Electrical Engineering Technicians,0.0523771677241987,0.04324705796289124,64330.0,3.0,,Electrical Engineering Technicians
+17-3024.00,Electro-Mechanical Technicians,0.057588826204218596,0.04755024780994519,57790.0,3.0,81.0,Electro-Mechanical Technicians
+17-3024.01,Robotics Technicians,0.027882372868105597,0.023022065681737973,57790.0,3.0,,Robotics Technicians
+17-3025.00,Environmental Engineering Technicians,0.0293155789501111,0.024205442889677835,50560.0,4.0,25.0,Environmental Engineering Technicians
+17-3026.00,Industrial Engineering Technicians,0.015765266902059802,0.013017149287337904,55460.0,3.0,3.0,Industrial Engineering Technicians
+17-3027.00,Mechanical Engineering Technicians,0.0323122825761226,0.02667977705173391,56250.0,3.0,38.0,Mechanical Engineering Technicians
+17-3027.01,Automotive Engineering Technicians,0.0685333090122601,0.05658694648875827,56250.0,3.0,,Automotive Engineering Technicians
+17-3029.01,Non-Destructive Testing Specialists,0.0690544748602621,0.057017265473463676,63200.0,2.0,,Non-Destructive Testing Specialists
+17-3029.02,Electrical Engineering Technologists,0.0147229352060559,0.012156511317927174,63200.0,4.0,,Electrical Engineering Technologists
+17-3029.03,Electromechanical Engineering Technologists,0.077914294276296,0.06433268821345546,63200.0,4.0,,Electromechanical Engineering Technologists
+17-3029.04,Electronics Engineering Technologists,0.24143007908691722,0.19934526966477087,63200.0,3.0,,Electronics Engineering Technologists
+17-3029.05,Industrial Engineering Technologists,0.0207163424580786,0.01710517964203908,63200.0,4.0,,Industrial Engineering Technologists
+17-3029.06,Manufacturing Engineering Technologists,0.0243645033940924,0.020117412534976745,63200.0,4.0,,Manufacturing Engineering Technologists
+17-3029.07,Mechanical Engineering Technologists,0.3059243527771623,0.2525972440220627,63200.0,3.0,,Mechanical Engineering Technologists
+17-3029.08,Photonics Technicians,0.0041693267840158,0.0034425518776430696,63200.0,3.0,,Photonics Technicians
+17-3029.09,Manufacturing Production Technicians,0.0135503120480514,0.011188293602340017,63200.0,3.0,,Manufacturing Production Technicians
+17-3029.11,Nanotechnology Engineering Technologists,0.0307487850321167,0.025388820097617778,63200.0,4.0,,Nanotechnology Engineering Technologists
+17-3029.12,Nanotechnology Engineering Technicians,0.020976925382079598,0.01732033913439178,63200.0,3.0,,Nanotechnology Engineering Technicians
+19-1011.00,Animal Scientists,0.0142017693580538,0.01172619233322169,58380.0,5.0,6.0,Animal Scientists
+19-1012.00,Food Scientists and Technologists,0.0751781735742853,0.06207351354375193,65300.0,4.0,8.0,Food Scientists and Technologists
+19-1013.00,Soil and Plant Scientists,0.126122135216479,0.10413719429870372,63950.0,5.0,2.0,Soil and Plant Scientists
+19-1020.01,Biologists,0.1249495120584746,0.10316897658311663,77550.0,5.0,,Biologists
+19-1021.00,Biochemists and Biophysicists,0.0889890685463378,0.07347696663844472,93280.0,5.0,3.0,Biochemists and Biophysicists
+19-1022.00,Microbiologists,0.06983622363226501,0.057662743950521705,71650.0,5.0,1.2,Microbiologists
+19-1023.00,Zoologists and Wildlife Biologists,0.0396086044481505,0.03270424283760949,63420.0,5.0,30.0,Zoologists and Wildlife Biologists
+19-1029.01,Bioinformatics Scientists,0.2521139789709573,0.2081668088512309,79590.0,5.0,,Bioinformatics Scientists
+19-1029.02,Molecular and Cellular Biologists,0.0323122825761225,0.026679777051733827,79590.0,5.0,,Molecular and Cellular Biologists
+19-1029.03,Geneticists,0.07869604304829869,0.06497816669051332,79590.0,5.0,,Geneticists
+19-1031.01,Soil and Water Conservationists,0.0205860509960781,0.016997599895862726,61310.0,4.0,,Soil and Water Conservationists
+19-1031.03,Park Naturalists,0.0027361207020103,0.0022591746697032075,61310.0,4.0,,Park Naturalists
+19-1041.00,Epidemiologists,0.06306106760823929,0.052068597149351685,69660.0,5.0,20.0,Epidemiologists
+19-1042.00,"Medical Scientists, Except Epidemiologists",0.0364816093601383,0.030122328929376895,84810.0,5.0,0.5,"Medical Scientists, Except Epidemiologists"
+19-2011.00,Astronomers,0.1713332725306505,0.1414673662218959,105680.0,5.0,4.0,Astronomers
+19-2012.00,Physicists,0.0372633581321415,0.03076780740643517,120950.0,5.0,10.0,Physicists
+19-2021.00,Atmospheric and Space Scientists,0.0749175906502845,0.061858354051399396,94110.0,4.0,67.0,Atmospheric and Space Scientists
+19-2031.00,Chemists,0.2618858386209948,0.21623528981445722,76890.0,4.0,10.0,Chemists
+19-2032.00,Materials Scientists,0.2075542989667884,0.17137453565892058,99800.0,5.0,2.0,Materials Scientists
+19-2041.00,"Environmental Scientists and Specialists, Including Health",0.09159489778634769,0.07562856156197167,71130.0,4.0,3.0,"Environmental Scientists and Specialists, Including Health"
+19-2041.01,Climate Change Analysts,0.0370027752081403,0.0305526479140823,71130.0,5.0,,Climate Change Analysts
+19-2041.02,Environmental Restoration Planners,0.0027361207020103,0.0022591746697032075,71130.0,5.0,,Environmental Restoration Planners
+19-2041.03,Industrial Ecologists,0.10670870737840539,0.08810781211842815,71130.0,5.0,,Industrial Ecologists
+19-2042.00,"Geoscientists, Except Hydrologists and Geographers",0.052637750648199796,0.043462217455244014,91130.0,4.0,63.0,"Geoscientists, Except Hydrologists and Geographers"
+19-2043.00,Hydrologists,0.0982397623483731,0.0811151286169655,79370.0,5.0,1.4,Hydrologists
+19-2099.01,Remote Sensing Scientists and Technologists,0.0341363630441297,0.02818589349820291,107230.0,5.0,,Remote Sensing Scientists and Technologists
+19-3011.00,Economists,0.2333520084428865,0.19267532540183735,104340.0,5.0,43.0,Economists
+19-3011.01,Environmental Economists,0.0789566259722998,0.06519332618286611,104340.0,5.0,,Environmental Economists
+19-3022.00,Survey Researchers,0.1145261950984348,0.09456259688900871,57700.0,5.0,23.0,Survey Researchers
+19-3031.01,School Psychologists,0.0420841422261595,0.034748258014959746,76990.0,5.0,,School Psychologists
+19-3031.02,Clinical Psychologists,0.5060520384099225,0.4178397341489315,76990.0,5.0,,Clinical Psychologists
+19-3031.03,Counseling Psychologists,0.0654063139242483,0.05400503258052601,76990.0,5.0,,Counseling Psychologists
+19-3032.00,Industrial-Organizational Psychologists,0.3782361141874365,0.31230400314993484,97260.0,5.0,1.2,Industrial-Organizational Psychologists
+19-3039.01,Neuropsychologists and Clinical Neuropsychologists,0.0067751560240257,0.005594146801170008,100770.0,5.0,,Neuropsychologists and Clinical Neuropsychologists
+19-3041.00,Sociologists,0.226707143880861,0.18718875834684345,82050.0,5.0,6.0,Sociologists
+19-3051.00,Urban and Regional Planners,0.0320516996521215,0.026464617559381124,73050.0,5.0,13.0,Urban and Regional Planners
+19-3091.01,Anthropologists,0.3873565165274713,0.3198345853822792,62410.0,5.0,,Anthropologists
+19-3091.02,Archeologists,0.1568709202485958,0.12952601439632158,62410.0,5.0,,Archeologists
+19-3092.00,Geographers,0.0691847663222626,0.05712484521964003,80300.0,5.0,25.0,Geographers
+19-3093.00,Historians,0.4935440580578746,0.40751207851600185,61140.0,5.0,44.0,Historians
+19-3094.00,Political Scientists,0.32312282576122753,0.2667977705173404,117570.0,5.0,4.0,Political Scientists
+19-3099.01,Transportation Planners,0.0551132884262092,0.04550623263259461,81340.0,4.0,,Transportation Planners
+19-4011.01,Agricultural Technicians,0.026709749710101302,0.022053847966150984,40860.0,3.0,,Agricultural Technicians
+19-4011.02,Food Science Technicians,0.0909434404763453,0.07509066283109,40860.0,3.0,,Food Science Technicians
+19-4021.00,Biological Technicians,0.1323761253925029,0.1093010221151685,44500.0,4.0,30.0,Biological Technicians
+19-4031.00,Chemical Technicians,0.1153079438704378,0.09520807536606682,48160.0,3.0,57.0,Chemical Technicians
+19-4041.01,Geophysical Data Technicians,0.0075569047960286,0.006239625278228033,53300.0,4.0,,Geophysical Data Technicians
+19-4041.02,Geological Sample Test Technicians,0.0179802217560683,0.014846004972335871,53300.0,4.0,,Geological Sample Test Technicians
+19-4051.01,Nuclear Equipment Operation Technicians,0.0096415681880365,0.007960901217049565,79140.0,3.0,,Nuclear Equipment Operation Technicians
+19-4051.02,Nuclear Monitoring Technicians,0.0061236987140232,0.005056248070288253,79140.0,3.0,,Nuclear Monitoring Technicians
+19-4061.00,Social Science Research Assistants,0.1576526690205985,0.13017149287337942,46640.0,4.0,65.0,Social Science Research Assistants
+19-4061.01,City and Regional Planning Aides,0.14540527159255248,0.12005899673280325,46640.0,4.0,,City and Regional Planning Aides
+19-4091.00,"Environmental Science and Protection Technicians, Including Health",0.0370027752081402,0.030552647914082222,46170.0,4.0,77.0,"Environmental Science and Protection Technicians, Including Health"
+19-4092.00,Forensic Science Technicians,0.0042996182460163,0.0035501316238194204,58230.0,4.0,1.0,Forensic Science Technicians
+19-4093.00,Forest and Conservation Technicians,0.0274914984821044,0.02269932644320917,37180.0,3.0,42.0,Forest and Conservation Technicians
+19-4099.01,Quality Control Analysts,0.0243645033940923,0.020117412534976658,49670.0,3.0,,Quality Control Analysts
+19-4099.02,Precision Agriculture Technicians,0.0091204023400345,0.007530582232344163,49670.0,4.0,,Precision Agriculture Technicians
+19-4099.03,Remote Sensing Technicians,0.18970436867272059,0.15663611043276104,49670.0,4.0,,Remote Sensing Technicians
+21-1011.00,Substance Abuse and Behavioral Disorder Counselors,0.1086630793084126,0.08972150831107316,47790.0,5.0,3.0,Substance Abuse and Behavioral Disorder Counselors
+21-1012.00,"Educational, Guidance, School, and Vocational Counselors",0.40598819559354216,0.3352184890854969,56310.0,5.0,0.9,"Educational, Guidance, School, and Vocational Counselors"
+21-1013.00,Marriage and Family Therapists,0.11530794387043801,0.095208075366067,50090.0,5.0,1.4,Marriage and Family Therapists
+21-1014.00,Mental Health Counselors,0.576930593738192,0.47636311606886445,47790.0,5.0,0.5,Mental Health Counselors
+21-1015.00,Rehabilitation Counselors,0.010032442574038,0.00828364045557862,35630.0,5.0,0.9,Rehabilitation Counselors
+21-1021.00,"Child, Family, and School Social Workers",0.0063842816380241,0.005271407562640872,46270.0,4.0,3.0,"Child, Family, and School Social Workers"
+21-1022.00,Healthcare Social Workers,0.0187619705280711,0.01549148344939381,56200.0,5.0,0.4,Healthcare Social Workers
+21-1023.00,Mental Health and Substance Abuse Social Workers,0.0366119008221389,0.030229908675553335,44840.0,5.0,0.3,Mental Health and Substance Abuse Social Workers
+21-1091.00,Health Educators,0.0405206446821537,0.0334573010608437,54220.0,4.0,5.0,Health Educators
+21-1093.00,Social and Human Service Assistants,0.0039087438600148,0.0032273923852903673,33750.0,4.0,13.0,Social and Human Service Assistants
+21-1094.00,Community Health Workers,0.0196740107620746,0.01624454167262827,39540.0,4.0,,Community Health Workers
+21-2011.00,Clergy,0.6729554012325567,0.555649389000832,48990.0,5.0,0.8,Clergy
+21-2021.00,"Directors, Religious Activities and Education",0.054722414040207404,0.04518349339406531,40810.0,4.0,3.0,"Directors, Religious Activities and Education"
+23-1011.00,Lawyers,0.1579132519445995,0.13038665236573213,120910.0,5.0,4.0,Lawyers
+23-1012.00,Judicial Law Clerks,0.076611379656291,0.06325689075169195,53540.0,5.0,41.0,Judicial Law Clerks
+23-1021.00,"Administrative Law Judges, Adjudicators, and Hearing Officers",0.1924404893747311,0.15889528510246442,99850.0,5.0,64.0,"Administrative Law Judges, Adjudicators, and Hearing Officers"
+23-1022.00,"Arbitrators, Mediators, and Conciliators",0.283774804237078,0.23430868717208359,62270.0,5.0,6.0,"Arbitrators, Mediators, and Conciliators"
+23-1023.00,"Judges, Magistrate Judges, and Magistrates",0.0475563836301804,0.039266607354366406,133920.0,5.0,40.0,"Judges, Magistrate Judges, and Magistrates"
+23-2011.00,Paralegals and Legal Assistants,0.0440385141561672,0.03636195420760518,50940.0,3.0,94.0,Paralegals and Legal Assistants
+23-2091.00,Court Reporters,0.0770022540422925,0.063579629990221,57150.0,3.0,50.0,Court Reporters
+23-2093.00,"Title Examiners, Abstractors, and Searchers",0.0136806035100518,0.011295873348516287,47130.0,2.0,99.0,"Title Examiners, Abstractors, and Searchers"
+25-1011.00,"Business Teachers, Postsecondary",0.4356946489296549,0.3597466712137039,83960.0,5.0,,"Business Teachers, Postsecondary"
+25-1021.00,"Computer Science Teachers, Postsecondary",0.3491811181613262,0.28831371975260944,82220.0,5.0,,"Computer Science Teachers, Postsecondary"
+25-1022.00,"Mathematical Science Teachers, Postsecondary",0.4543263279957257,0.37513057491692153,73230.0,5.0,,"Mathematical Science Teachers, Postsecondary"
+25-1031.00,"Architecture Teachers, Postsecondary",0.3859233104454659,0.31865120817433945,86980.0,5.0,,"Architecture Teachers, Postsecondary"
+25-1032.00,"Engineering Teachers, Postsecondary",0.3971283761775084,0.3279030663455052,101720.0,5.0,,"Engineering Teachers, Postsecondary"
+25-1041.00,"Agricultural Sciences Teachers, Postsecondary",0.4031217834295312,0.33285173466961715,84640.0,5.0,,"Agricultural Sciences Teachers, Postsecondary"
+25-1042.00,"Biological Science Teachers, Postsecondary",0.5829240009902144,0.481311784392976,82550.0,5.0,,"Biological Science Teachers, Postsecondary"
+25-1043.00,"Forestry and Conservation Science Teachers, Postsecondary",0.4910685202798653,0.4054680633386514,86900.0,5.0,,"Forestry and Conservation Science Teachers, Postsecondary"
+25-1051.00,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",0.5129574858959485,0.4235414606962777,90860.0,5.0,,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary"
+25-1052.00,"Chemistry Teachers, Postsecondary",0.3863141848314674,0.31897394741286844,79550.0,5.0,,"Chemistry Teachers, Postsecondary"
+25-1053.00,"Environmental Science Teachers, Postsecondary",0.43282823676564397,0.3573799167978242,79910.0,5.0,,"Environmental Science Teachers, Postsecondary"
+25-1054.00,"Physics Teachers, Postsecondary",0.5060520384099223,0.41783973414893133,90800.0,5.0,,"Physics Teachers, Postsecondary"
+25-1061.00,"Anthropology and Archeology Teachers, Postsecondary",0.4792119972378203,0.39567830643660384,83940.0,5.0,,"Anthropology and Archeology Teachers, Postsecondary"
+25-1062.00,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",0.6316530077783996,0.5215466094629299,74440.0,5.0,,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary"
+25-1063.00,"Economics Teachers, Postsecondary",0.6307409675443961,0.5207935512396955,101480.0,5.0,,"Economics Teachers, Postsecondary"
+25-1064.00,"Geography Teachers, Postsecondary",0.632825630936404,0.5225148271785169,80350.0,5.0,,"Geography Teachers, Postsecondary"
+25-1065.00,"Political Science Teachers, Postsecondary",0.6307409675443961,0.5207935512396955,83370.0,5.0,,"Political Science Teachers, Postsecondary"
+25-1066.00,"Psychology Teachers, Postsecondary",0.6433792393584441,0.5312287866188011,76710.0,5.0,,"Psychology Teachers, Postsecondary"
+25-1067.00,"Sociology Teachers, Postsecondary",0.6329559223984045,0.5226224069246933,74140.0,5.0,,"Sociology Teachers, Postsecondary"
+25-1071.00,"Health Specialties Teachers, Postsecondary",0.6307409675443961,0.5207935512396955,97370.0,5.0,,"Health Specialties Teachers, Postsecondary"
+25-1072.00,"Nursing Instructors and Teachers, Postsecondary",0.5395369441440496,0.4454877289162526,73490.0,5.0,,"Nursing Instructors and Teachers, Postsecondary"
+25-1081.00,"Education Teachers, Postsecondary",0.6536722648564832,0.5397275865667325,64780.0,5.0,,"Education Teachers, Postsecondary"
+25-1082.00,"Library Science Teachers, Postsecondary",0.6143242433323335,0.5072385032214755,71560.0,5.0,,"Library Science Teachers, Postsecondary"
+25-1111.00,"Criminal Justice and Law Enforcement Teachers, Postsecondary",0.6307409675443961,0.5207935512396955,61900.0,5.0,,"Criminal Justice and Law Enforcement Teachers, Postsecondary"
+25-1112.00,"Law Teachers, Postsecondary",0.5835754583002168,0.4818496831238578,111140.0,5.0,,"Law Teachers, Postsecondary"
+25-1113.00,"Social Work Teachers, Postsecondary",0.6674831598285357,0.5511310396614253,68300.0,5.0,,"Social Work Teachers, Postsecondary"
+25-1121.00,"Art, Drama, and Music Teachers, Postsecondary",0.6005133483602814,0.495835050126783,69960.0,5.0,,"Art, Drama, and Music Teachers, Postsecondary"
+25-1122.00,"Communications Teachers, Postsecondary",0.6048129666062976,0.49938518175060237,68910.0,5.0,,"Communications Teachers, Postsecondary"
+25-1123.00,"English Language and Literature Teachers, Postsecondary",1.0401167411499515,0.8588091137257776,66590.0,5.0,,"English Language and Literature Teachers, Postsecondary"
+25-1124.00,"Foreign Language and Literature Teachers, Postsecondary",0.9775768393897141,0.8071708355611312,67640.0,5.0,,"Foreign Language and Literature Teachers, Postsecondary"
+25-1125.00,"History Teachers, Postsecondary",0.6396007869604297,0.5281089739796869,74590.0,5.0,,"History Teachers, Postsecondary"
+25-1126.00,"Philosophy and Religion Teachers, Postsecondary",0.656278094096493,0.5418791814902594,71890.0,5.0,,"Philosophy and Religion Teachers, Postsecondary"
+25-1191.00,Graduate Teaching Assistants,0.1764146395486701,0.14566297632277367,33700.0,5.0,,Graduate Teaching Assistants
+25-1192.00,"Home Economics Teachers, Postsecondary",0.553608422040103,0.45710634150329793,71380.0,5.0,,"Home Economics Teachers, Postsecondary"
+25-1193.00,"Recreation and Fitness Studies Teachers, Postsecondary",0.7998592852210388,0.6604320617765939,62620.0,5.0,,"Recreation and Fitness Studies Teachers, Postsecondary"
+25-1194.00,"Vocational Education Teachers, Postsecondary",0.3917864262354882,0.32349229675227503,53120.0,3.0,,"Vocational Education Teachers, Postsecondary"
+25-2011.00,"Preschool Teachers, Except Special Education",0.2157626610728193,0.17815205966803022,29780.0,3.0,0.7,"Preschool Teachers, Except Special Education"
+25-2012.00,"Kindergarten Teachers, Except Special Education",0.1344607887845105,0.11102229805398978,55470.0,4.0,15.0,"Kindergarten Teachers, Except Special Education"
+25-2021.00,"Elementary School Teachers, Except Special Education",0.3680733801513976,0.3039127829481795,58230.0,4.0,0.4,"Elementary School Teachers, Except Special Education"
+25-2022.00,"Middle School Teachers, Except Special and Career/Technical Education",0.4704824692837869,0.38847046344278835,58600.0,4.0,,"Middle School Teachers, Except Special and Career/Technical Education"
+25-2023.00,"Career/Technical Education Teachers, Middle School",0.2845565530090804,0.23495416564914115,59230.0,4.0,26.0,"Career/Technical Education Teachers, Middle School"
+25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",0.4756941277638067,0.39277365328984226,60320.0,4.0,,"Secondary School Teachers, Except Special and Career/Technical Education"
+25-2032.00,"Career/Technical Education Teachers, Secondary School",0.3253377806152355,0.2686266262023379,60250.0,4.0,0.9,"Career/Technical Education Teachers, Secondary School"
+25-2051.00,"Special Education Teachers, Preschool",0.0575888262042185,0.04755024780994511,55840.0,5.0,,"Special Education Teachers, Preschool"
+25-2052.00,"Special Education Teachers, Kindergarten and Elementary School",0.066448645620252,0.05486567054993658,59390.0,4.0,,"Special Education Teachers, Kindergarten and Elementary School"
+25-2053.00,"Special Education Teachers, Middle School",0.3906138030774834,0.3225240790366876,60250.0,4.0,1.6,"Special Education Teachers, Middle School"
+25-2054.00,"Special Education Teachers, Secondary School",0.4139359747755722,0.3417808536022539,60600.0,4.0,0.8,"Special Education Teachers, Secondary School"
+25-2059.01,Adapted Physical Education Specialists,0.0647548566142459,0.05346713384964434,56680.0,4.0,,Adapted Physical Education Specialists
+25-3011.00,Adult Basic and Secondary Education and Literacy Teachers and Instructors,0.6201873591223559,0.5120795917994112,53630.0,4.0,19.0,Adult Basic and Secondary Education and Literacy Teachers and Instructors
+25-3021.00,Self-Enrichment Education Teachers,0.5582989146721207,0.4609792123656463,38720.0,3.0,13.0,Self-Enrichment Education Teachers
+25-3099.02,Tutors,1.5610220062279314,1.2889129389388134,30850.0,4.0,,Tutors
+25-4011.00,Archivists,1.4767234303136112,1.219308843162717,52240.0,5.0,76.0,Archivists
+25-4012.00,Curators,0.1620825787286157,0.13382920424337552,53780.0,5.0,0.7,Curators
+25-4013.00,Museum Technicians and Conservators,0.031139659418118002,0.02571155933614667,43020.0,4.0,59.0,Museum Technicians and Conservators
+25-4021.00,Librarians,0.2411694961629158,0.19913011017241786,59050.0,5.0,65.0,Librarians
+25-4031.00,Library Technicians,0.097718596500371,0.08068480963226,34040.0,3.0,99.0,Library Technicians
+25-9011.00,Audio-Visual and Multimedia Collections Specialists,0.0872952795403314,0.07207842993815225,49600.0,4.0,39.0,Audio-Visual and Multimedia Collections Specialists
+25-9021.00,Farm and Home Management Advisors,0.0504227957941913,0.041633361770246055,49840.0,5.0,0.8,Farm and Home Management Advisors
+25-9031.00,Instructional Coordinators,0.1468384776745576,0.12124237394074279,64450.0,5.0,0.4,Instructional Coordinators
+25-9031.01,Instructional Designers and Technologists,0.8281325324751461,0.6837768666968611,64450.0,5.0,,Instructional Designers and Technologists
+25-9041.00,Teacher Assistants,0.17498143346666462,0.1444795991148338,26970.0,3.0,56.0,Teacher Assistants
+27-1011.00,Art Directors,0.12442834621047251,0.10273865759841115,92780.0,4.0,2.0,Art Directors
+27-1012.00,Craft Artists,0.0922463550963503,0.07616646029285351,34240.0,3.0,4.0,Craft Artists
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",0.3665098826073919,0.3026218259940635,49380.0,3.0,4.0,"Fine Artists, Including Painters, Sculptors, and Illustrators"
+27-1014.00,Multimedia Artists and Animators,0.5920444033302494,0.48884236662532066,72520.0,4.0,1.5,Multimedia Artists and Animators
+27-1021.00,Commercial and Industrial Designers,0.0505530872561918,0.0417409415164224,66590.0,4.0,4.0,Commercial and Industrial Designers
+27-1022.00,Fashion Designers,0.0385662727521462,0.031843604868198434,72720.0,3.0,2.0,Fashion Designers
+27-1023.00,Floral Designers,0.0028664121640108,0.0023667544158795586,27200.0,2.0,5.0,Floral Designers
+27-1024.00,Graphic Designers,0.0827350783703139,0.06831313882197995,50370.0,4.0,8.0,Graphic Designers
+27-1025.00,Interior Designers,0.025146252166095402,0.02076289101203485,53370.0,4.0,2.0,Interior Designers
+27-1026.00,Merchandise Displayers and Window Trimmers,0.0106838998840405,0.008821539186460375,28450.0,3.0,48.0,Merchandise Displayers and Window Trimmers
+27-1027.00,Set and Exhibit Designers,0.0389571471381479,0.03216634410672765,54270.0,5.0,0.6,Set and Exhibit Designers
+27-2011.00,Actors,0.7804458573829653,0.6444026795963185,17.54,2.0,37.0,Actors
+27-2012.01,Producers,0.0779142942762959,0.06433268821345538,71680.0,4.0,,Producers
+27-2012.02,"Directors- Stage, Motion Pictures, Television, and Radio",0.0775234198902942,0.06400994897492616,71680.0,4.0,,"Directors- Stage, Motion Pictures, Television, and Radio"
+27-2012.03,Program Directors,0.0142017693580537,0.011726192333221608,71680.0,4.0,,Program Directors
+27-2012.04,Talent Directors,0.014462352282054902,0.011941351825574476,71680.0,4.0,,Talent Directors
+27-2012.05,Technical Directors/Managers,0.0048207840940183,0.003980450608524825,71680.0,4.0,,Technical Directors/Managers
+27-2021.00,Athletes and Sports Competitors,0.0028664121640108,0.0023667544158795586,50650.0,2.0,28.0,Athletes and Sports Competitors
+27-2022.00,Coaches and Scouts,0.0280126643301062,0.023129645427914406,33780.0,4.0,1.3,Coaches and Scouts
+27-2031.00,Dancers,0.0041693267840158,0.0034425518776430696,16.31,3.0,13.0,Dancers
+27-2032.00,Choreographers,0.0155046839780587,0.012801989794985117,47800.0,4.0,0.4,Choreographers
+27-2041.01,Music Directors,0.0106838998840404,0.008821539186460293,49630.0,4.0,,Music Directors
+27-2041.04,Music Composers and Arrangers,0.2217560683248419,0.18310072799214203,49630.0,3.0,,Music Composers and Arrangers
+27-2042.01,Singers,0.0345272374301309,0.028508632736731713,28.15,3.0,,Singers
+27-2042.02,"Musicians, Instrumental",0.0160258498260608,0.013232308779690605,28.15,4.0,,"Musicians, Instrumental"
+27-3011.00,Radio and Television Announcers,0.02371304608409,0.019579513804095068,33220.0,4.0,10.0,Radio and Television Announcers
+27-3012.00,Public Address System and Other Announcers,0.0027361207020103,0.0022591746697032075,27720.0,2.0,72.0,Public Address System and Other Announcers
+27-3021.00,Broadcast News Analysts,0.2062513843467835,0.17029873819715716,66880.0,4.0,7.0,Broadcast News Analysts
+27-3022.00,Reporters and Correspondents,0.2643613763990041,0.21827930499180773,41260.0,4.0,11.0,Reporters and Correspondents
+27-3031.00,Public Relations Specialists,0.4982345506898928,0.4113849493783507,60000.0,4.0,18.0,Public Relations Specialists
+27-3041.00,Editors,1.2758139959088477,1.0534208745587899,59480.0,4.0,6.0,Editors
+27-3042.00,Technical Writers,1.7819963257807714,1.4713681884538983,71850.0,4.0,89.0,Technical Writers
+27-3043.04,Copy Writers,1.6077966410861093,1.3275340678161223,62170.0,4.0,,Copy Writers
+27-3043.05,"Poets, Lyricists and Creative Writers",0.7863089731729874,0.649243768174254,62170.0,4.0,,"Poets, Lyricists and Creative Writers"
+27-3091.00,Interpreters and Translators,0.6148454091803359,0.5076688222061813,49930.0,4.0,38.0,Interpreters and Translators
+27-4011.00,Audio and Video Equipment Technicians,0.1403239045745328,0.11586338663192541,43770.0,3.0,55.0,Audio and Video Equipment Technicians
+27-4012.00,Broadcast Technicians,0.0543315396542063,0.04486075415553658,40080.0,3.0,74.0,Broadcast Technicians
+27-4013.00,Radio Operators,0.0053419499420202,0.004410769593230147,42220.0,3.0,98.0,Radio Operators
+27-4014.00,Sound Engineering Technicians,0.011335357194043,0.00935943791734213,52390.0,3.0,13.0,Sound Engineering Technicians
+27-4021.00,Photographers,0.101366757436385,0.08369704252519784,34000.0,3.0,2.0,Photographers
+27-4031.00,"Camera Operators, Television, Video, and Motion Picture",0.006514573100024601,0.005378987308817224,54570.0,3.0,60.0,"Camera Operators, Television, Video, and Motion Picture"
+27-4032.00,Film and Video Editors,0.1271644669124826,0.1049978322681142,62650.0,3.0,31.0,Film and Video Editors
+29-1011.00,Chiropractors,0.0185013876040702,0.015276323957041192,71410.0,5.0,3.0,Chiropractors
+29-1021.00,"Dentists, General",0.0330940313481255,0.027325255528791934,151850.0,5.0,0.4,"Dentists, General"
+29-1023.00,Orthodontists,0.0039087438600148,0.0032273923852903673,208000.0,5.0,2.0,Orthodontists
+29-1024.00,Prosthodontists,0.0066448645620251,0.005486567054993575,176540.0,5.0,6.0,Prosthodontists
+29-1031.00,Dietitians and Nutritionists,0.1697697749866448,0.14017640926777994,60370.0,5.0,0.4,Dietitians and Nutritionists
+29-1041.00,Optometrists,0.011074774270042,0.00914427842498943,111790.0,5.0,14.0,Optometrists
+29-1051.00,Pharmacists,0.0706179724042681,0.058308222427579895,126120.0,5.0,1.2,Pharmacists
+29-1061.00,Anesthesiologists,0.0032572865500123,0.0026894936544086118,208000.0,5.0,,Anesthesiologists
+29-1062.00,Family and General Practitioners,0.0651457310002474,0.053789873088173394,201100.0,5.0,,Family and General Practitioners
+29-1063.00,"Internists, General",0.074266133340282,0.06132045532051763,194500.0,5.0,,"Internists, General"
+29-1064.00,Obstetricians and Gynecologists,0.072963218720277,0.06024465785875413,208000.0,5.0,,Obstetricians and Gynecologists
+29-1065.00,"Pediatricians, General",0.0543315396542062,0.044860754155536496,170560.0,5.0,,"Pediatricians, General"
+29-1066.00,Psychiatrists,0.0247553777800939,0.020440151773505798,208000.0,5.0,,Psychiatrists
+29-1067.00,Surgeons,0.0099021511120375,0.00817606070940227,208000.0,5.0,,Surgeons
+29-1069.01,Allergists and Immunologists,0.057849409128219696,0.047765407302297974,200890.0,5.0,,Allergists and Immunologists
+29-1069.03,Hospitalists,0.0072963218720277,0.006024465785875413,200890.0,5.0,,Hospitalists
+29-1069.04,Neurologists,0.0027361207020103,0.0022591746697032075,200890.0,5.0,,Neurologists
+29-1069.05,Nuclear Medicine Physicians,0.1030605464423914,0.08509557922549031,200890.0,5.0,,Nuclear Medicine Physicians
+29-1069.06,Ophthalmologists,0.0151138095920572,0.012479250556456066,200890.0,5.0,,Ophthalmologists
+29-1069.07,Pathologists,0.0648851480762463,0.05357471359582061,200890.0,5.0,,Pathologists
+29-1069.08,Physical Medicine and Rehabilitation Physicians,0.0075569047960286,0.006239625278228033,200890.0,5.0,,Physical Medicine and Rehabilitation Physicians
+29-1069.09,Preventive Medicine Physicians,0.012898854738048901,0.010650394871458262,200890.0,5.0,,Preventive Medicine Physicians
+29-1069.10,Radiologists,0.1444932313585487,0.11930593850956854,200890.0,5.0,,Radiologists
+29-1069.11,Sports Medicine Physicians,0.0054722414040207,0.004518349339406497,200890.0,5.0,,Sports Medicine Physicians
+29-1071.00,Physician Assistants,0.0156349754400593,0.01290956954116155,108610.0,5.0,14.0,Physician Assistants
+29-1071.01,Anesthesiologist Assistants,0.0054722414040207,0.004518349339406497,108610.0,5.0,,Anesthesiologist Assistants
+29-1122.00,Occupational Therapists,0.0160258498260608,0.013232308779690605,84270.0,5.0,0.4,Occupational Therapists
+29-1122.01,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",0.0293155789501113,0.024205442889678,84270.0,5.0,,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists"
+29-1123.00,Physical Therapists,0.045080845852171,0.03722259217701582,87930.0,5.0,2.0,Physical Therapists
+29-1124.00,Radiation Therapists,0.0083386535680315,0.006885103755286056,82330.0,3.0,34.0,Radiation Therapists
+29-1125.00,Recreational Therapists,0.0177196388320672,0.014630845479983086,47860.0,4.0,0.3,Recreational Therapists
+29-1125.01,Art Therapists,0.0859923649203265,0.07100263247638883,47860.0,5.0,,Art Therapists
+29-1125.02,Music Therapists,0.1405844874985338,0.1160785461242781,47860.0,4.0,,Music Therapists
+29-1126.00,Respiratory Therapists,0.0991518025823766,0.08186818684019995,60280.0,3.0,7.0,Respiratory Therapists
+29-1127.00,Speech-Language Pathologists,0.024494794856092898,0.020224992281153095,77510.0,5.0,0.6,Speech-Language Pathologists
+29-1128.00,Exercise Physiologists,0.1005850086643819,0.08305156404813964,49270.0,5.0,,Exercise Physiologists
+29-1131.00,Veterinarians,0.022149548540084,0.01828855684997886,93830.0,5.0,4.0,Veterinarians
+29-1141.00,Registered Nurses,0.0168075985980637,0.013877787256748628,71730.0,3.0,0.9,Registered Nurses
+29-1141.01,Acute Care Nurses,0.039869187372151095,0.03291940232996186,71730.0,3.0,,Acute Care Nurses
+29-1141.02,Advanced Practice Psychiatric Nurses,0.0625399017602373,0.051638278164646285,71730.0,5.0,,Advanced Practice Psychiatric Nurses
+29-1141.03,Critical Care Nurses,0.0779142942762958,0.0643326882134553,71730.0,3.0,,Critical Care Nurses
+29-1141.04,Clinical Nurse Specialists,0.1164805670284422,0.0961762930816539,71730.0,5.0,,Clinical Nurse Specialists
+29-1161.00,Nurse Midwives,0.0485987153261844,0.04012724532377722,103770.0,5.0,,Nurse Midwives
+29-1171.00,Nurse Practitioners,0.1446235228205491,0.11941351825574482,107030.0,5.0,,Nurse Practitioners
+29-1181.00,Audiologists,0.0050813670180192005,0.004195610100877445,75920.0,5.0,0.3,Audiologists
+29-1199.01,Acupuncturists,0.0280126643301063,0.023129645427914493,73960.0,5.0,,Acupuncturists
+29-1199.04,Naturopathic Physicians,0.043387056846164604,0.03582405547672334,73960.0,5.0,,Naturopathic Physicians
+29-1199.05,Orthoptists,0.0089901108780341,0.007423002486167893,73960.0,5.0,,Orthoptists
+29-2011.00,Medical and Clinical Laboratory Technologists,0.048207840940183,0.03980450608524825,52330.0,4.0,90.0,Medical and Clinical Laboratory Technologists
+29-2011.01,Cytogenetic Technologists,0.0067751560240257,0.005594146801170008,52330.0,4.0,,Cytogenetic Technologists
+29-2011.02,Cytotechnologists,0.0308790764941172,0.02549639984379413,52330.0,5.0,,Cytotechnologists
+29-2011.03,Histotechnologists and Histologic Technicians,0.013029146200049399,0.010757974617634612,52330.0,3.0,,Histotechnologists and Histologic Technicians
+29-2012.00,Medical and Clinical Laboratory Technicians,0.07648108819429049,0.0631493110055156,52330.0,3.0,47.0,Medical and Clinical Laboratory Technicians
+29-2021.00,Dental Hygienists,0.0069054474860262,0.005701726547346359,74820.0,3.0,68.0,Dental Hygienists
+29-2031.00,Cardiovascular Technologists and Technicians,0.0162864327500617,0.013447468272043225,56850.0,3.0,23.0,Cardiovascular Technologists and Technicians
+29-2032.00,Diagnostic Medical Sonographers,0.0022149548540084,0.0018288556849978858,72510.0,3.0,35.0,Diagnostic Medical Sonographers
+29-2033.00,Nuclear Medicine Technologists,0.0211072168440801,0.017427918880568133,76820.0,3.0,13.0,Nuclear Medicine Technologists
+29-2034.00,Radiologic Technologists,0.0165470156740627,0.013662627764395925,59520.0,3.0,,Radiologic Technologists
+29-2035.00,Magnetic Resonance Imaging Technologists,0.028664121640108703,0.023667544158796166,71670.0,3.0,,Magnetic Resonance Imaging Technologists
+29-2041.00,Emergency Medical Technicians and Paramedics,0.0037784523980143,0.0031198126391140165,34320.0,3.0,5.0,Emergency Medical Technicians and Paramedics
+29-2051.00,Dietetic Technicians,0.053419499420202694,0.044107695932302037,27140.0,2.0,13.0,Dietetic Technicians
+29-2052.00,Pharmacy Technicians,0.0026058292400099,0.0021515949235269387,32700.0,3.0,92.0,Pharmacy Technicians
+29-2053.00,Psychiatric Technicians,0.0022149548540084,0.0018288556849978858,32870.0,3.0,4.0,Psychiatric Technicians
+29-2055.00,Surgical Technologists,0.0019543719300074,0.0016136961926451836,47300.0,3.0,34.0,Surgical Technologists
+29-2056.00,Veterinary Technologists and Technicians,0.0106838998840405,0.008821539186460375,34420.0,3.0,3.0,Veterinary Technologists and Technicians
+29-2061.00,Licensed Practical and Licensed Vocational Nurses,0.0026058292400099,0.0021515949235269387,46240.0,3.0,6.0,Licensed Practical and Licensed Vocational Nurses
+29-2071.00,Medical Records and Health Information Technicians,0.09602480749436429,0.07928627293196727,40350.0,3.0,91.0,Medical Records and Health Information Technicians
+29-2099.01,Neurodiagnostic Technologists,0.0048207840940183,0.003980450608524825,42920.0,3.0,,Neurodiagnostic Technologists
+29-2099.06,Radiologic Technicians,0.008729527954033,0.007207842993815109,42920.0,3.0,,Radiologic Technicians
+29-2099.07,Surgical Assistants,0.0049510755560187,0.004088030354701093,42920.0,3.0,,Surgical Assistants
+29-9011.00,Occupational Health and Safety Specialists,0.0019543719300074,0.0016136961926451836,73020.0,4.0,17.0,Occupational Health and Safety Specialists
+29-9012.00,Occupational Health and Safety Technicians,0.011856523042045,0.009789756902047534,50780.0,3.0,25.0,Occupational Health and Safety Technicians
+29-9091.00,Athletic Trainers,0.011074774270041901,0.009144278424989346,47510.0,5.0,0.7,Athletic Trainers
+29-9092.00,Genetic Counselors,0.0727026357962761,0.06002949836640151,80370.0,5.0,,Genetic Counselors
+29-9099.01,Midwives,0.0284035387161077,0.023452384666443463,54620.0,4.0,,Midwives
+31-1011.00,Home Health Aides,0.0023452463160089,0.001936435431174237,24200.0,2.0,39.0,Home Health Aides
+31-1014.00,Nursing Assistants,0.014201769358053801,0.011726192333221691,28540.0,2.0,,Nursing Assistants
+31-1015.00,Orderlies,0.0041693267840158,0.0034425518776430696,28060.0,2.0,,Orderlies
+31-2011.00,Occupational Therapy Assistants,0.0269703326341024,0.022269007458503767,60220.0,3.0,3.0,Occupational Therapy Assistants
+31-2012.00,Occupational Therapy Aides,0.0022149548540084,0.0018288556849978858,28160.0,3.0,27.0,Occupational Therapy Aides
+31-9011.00,Massage Therapists,0.0199345936860756,0.01645970116498097,41420.0,3.0,54.0,Massage Therapists
+31-9091.00,Dental Assistants,0.0054722414040207,0.004518349339406497,38660.0,3.0,51.0,Dental Assistants
+31-9092.00,Medical Assistants,0.010423316960039501,0.008606379694107675,33610.0,3.0,30.0,Medical Assistants
+31-9094.00,Medical Transcriptionists,0.1095751195424161,0.09047456653430763,34770.0,3.0,89.0,Medical Transcriptionists
+31-9095.00,Pharmacy Aides,0.0216283826920821,0.017858237865273536,26450.0,2.0,72.0,Pharmacy Aides
+31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,0.038566272752146497,0.03184360486819868,27540.0,3.0,86.0,Veterinary Assistants and Laboratory Animal Caretakers
+31-9097.00,Phlebotomists,0.010423316960039501,0.008606379694107675,34480.0,3.0,,Phlebotomists
+31-9099.01,Speech-Language Pathology Assistants,0.0052116584800198,0.004303189847053877,37830.0,3.0,,Speech-Language Pathology Assistants
+33-1011.00,First-Line Supervisors of Correctional Officers,0.0050813670180192005,0.004195610100877445,63340.0,3.0,3.0,First-Line Supervisors of Correctional Officers
+33-1012.00,First-Line Supervisors of Police and Detectives,0.0183710961420695,0.015168744210864674,89030.0,3.0,0.4,First-Line Supervisors of Police and Detectives
+33-1021.01,Municipal Fire Fighting and Prevention Supervisors,0.0020846633920079,0.0017212759388215348,76330.0,3.0,,Municipal Fire Fighting and Prevention Supervisors
+33-1021.02,Forest Fire Fighting and Prevention Supervisors,0.0075569047960285995,0.006239625278228032,76330.0,3.0,,Forest Fire Fighting and Prevention Supervisors
+33-3012.00,Correctional Officers and Jailers,0.024234211932092,0.020009832788800475,44330.0,2.0,60.0,Correctional Officers and Jailers
+33-3021.01,Police Detectives,0.0102930254980391,0.008498799947931407,81920.0,3.0,,Police Detectives
+33-3021.02,Police Identification and Records Officers,0.0024755377780094,0.002044015177350588,81920.0,3.0,,Police Identification and Records Officers
+33-3021.03,Criminal Investigators and Special Agents,0.0162864327500617,0.013447468272043225,81920.0,3.0,,Criminal Investigators and Special Agents
+33-3021.05,Immigration and Customs Inspectors,0.0608461127542312,0.05023974146435405,81920.0,3.0,,Immigration and Customs Inspectors
+33-3021.06,Intelligence Analysts,0.0910737319383457,0.07519824257726627,81920.0,4.0,,Intelligence Analysts
+33-3031.00,Fish and Game Wardens,0.0056025328660211995,0.004625929085582848,57710.0,4.0,8.0,Fish and Game Wardens
+33-3051.01,Police Patrol Officers,0.07700225404229241,0.06357962999022093,61380.0,3.0,,Police Patrol Officers
+33-3051.03,Sheriffs and Deputy Sheriffs,0.0045602011700173,0.003765291116172123,61380.0,3.0,,Sheriffs and Deputy Sheriffs
+33-3052.00,Transit and Railroad Police,0.0022149548540084,0.0018288556849978858,74030.0,3.0,57.0,Transit and Railroad Police
+33-9021.00,Private Detectives and Investigators,0.0158955583640602,0.013124729033514169,50090.0,3.0,31.0,Private Detectives and Investigators
+33-9032.00,Security Guards,0.0078174877200296,0.0064547847705807345,28490.0,2.0,84.0,Security Guards
+33-9091.00,Crossing Guards,0.0027361207020103,0.0022591746697032075,28960.0,2.0,49.0,Crossing Guards
+33-9093.00,Transportation Security Screeners,0.0040390353220153,0.003334972131466718,41490.0,2.0,,Transportation Security Screeners
+33-9099.02,Retail Loss Prevention Specialists,0.0192831363760732,0.0159218024340993,30720.0,2.0,,Retail Loss Prevention Specialists
+35-1011.00,Chefs and Head Cooks,0.032442574038122896,0.026787356797910094,48460.0,3.0,10.0,Chefs and Head Cooks
+35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,0.0078174877200296,0.0064547847705807345,32450.0,2.0,63.0,First-Line Supervisors of Food Preparation and Serving Workers
+35-2011.00,"Cooks, Fast Food",0.0411721019921562,0.03399519979172545,22330.0,1.0,81.0,"Cooks, Fast Food"
+35-2012.00,"Cooks, Institution and Cafeteria",0.01055360842204,0.008713959440284025,26860.0,2.0,83.0,"Cooks, Institution and Cafeteria"
+35-2013.00,"Cooks, Private Household",0.0019543719300074,0.0016136961926451836,37590.0,3.0,30.0,"Cooks, Private Household"
+35-2014.00,"Cooks, Restaurant",0.14136623627053702,0.11672402460133639,26530.0,2.0,96.0,"Cooks, Restaurant"
+35-2015.00,"Cooks, Short Order",0.0026058292400099,0.0021515949235269387,23800.0,2.0,94.0,"Cooks, Short Order"
+35-2021.00,Food Preparation Workers,0.035830152050136004,0.029584430198495312,23730.0,1.0,87.0,Food Preparation Workers
+35-3011.00,Bartenders,0.0238433375460904,0.019687093550271338,22550.0,2.0,77.0,Bartenders
+35-3021.00,"Combined Food Preparation and Serving Workers, Including Fast Food",0.0112050657320425,0.009251858171165781,21250.0,1.0,92.0,"Combined Food Preparation and Serving Workers, Including Fast Food"
+35-3022.00,"Counter Attendants, Cafeteria, Food Concession, and Coffee Shop",0.0084689450300321,0.00699268350146249,22330.0,1.0,96.0,"Counter Attendants, Cafeteria, Food Concession, and Coffee Shop"
+35-3022.01,Baristas,0.0050813670180193,0.0041956101008775275,22330.0,1.0,,Baristas
+35-3031.00,Waiters and Waitresses,0.0212375083060806,0.017535498626744483,21780.0,2.0,94.0,Waiters and Waitresses
+35-9031.00,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",0.1886620369767168,0.1557754724633504,22160.0,2.0,97.0,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop"
+37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,0.0564162030462141,0.04658203009435804,39940.0,2.0,94.0,First-Line Supervisors of Housekeeping and Janitorial Workers
+37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",0.0217586741540826,0.017965817611449886,48220.0,3.0,,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers"
+37-2012.00,Maids and Housekeeping Cleaners,0.0101627340360386,0.008391220201755055,23770.0,2.0,69.0,Maids and Housekeeping Cleaners
+37-2021.00,Pest Control Workers,0.0050813670180192005,0.004195610100877445,35610.0,2.0,66.0,Pest Control Workers
+37-3013.00,Tree Trimmers and Pruners,0.0048207840940183,0.003980450608524825,38190.0,2.0,77.0,Tree Trimmers and Pruners
+39-1011.00,Gaming Supervisors,0.0123776888900469,0.010220075886752857,49420.0,2.0,28.0,Gaming Supervisors
+39-1021.00,First-Line Supervisors of Personal Service Workers,0.0225404229260854,0.01861129608850783,38400.0,3.0,8.0,First-Line Supervisors of Personal Service Workers
+39-1021.01,Spa Managers,0.07856575158629829,0.06487058694433705,38400.0,3.0,,Spa Managers
+39-2011.00,Animal Trainers,0.0022149548540084,0.0018288556849978858,29290.0,2.0,10.0,Animal Trainers
+39-2021.00,Nonfarm Animal Caretakers,0.0049510755560188,0.004088030354701176,23760.0,2.0,82.0,Nonfarm Animal Caretakers
+39-3031.00,"Ushers, Lobby Attendants, and Ticket Takers",0.0079477791820301,0.006562364516757084,22260.0,2.0,96.0,"Ushers, Lobby Attendants, and Ticket Takers"
+39-3091.00,Amusement and Recreation Attendants,0.0106838998840405,0.008821539186460375,22260.0,1.0,72.0,Amusement and Recreation Attendants
+39-3092.00,Costume Attendants,0.0101627340360385,0.008391220201754972,41190.0,2.0,61.0,Costume Attendants
+39-3093.00,"Locker Room, Coatroom, and Dressing Room Attendants",0.0327031569621242,0.027002516290263047,24030.0,2.0,43.0,"Locker Room, Coatroom, and Dressing Room Attendants"
+39-4021.00,Funeral Attendants,0.0065145731000247,0.005378987308817307,26400.0,2.0,37.0,Funeral Attendants
+39-4031.00,"Morticians, Undertakers, and Funeral Directors",0.012898854738048901,0.010650394871458262,52650.0,3.0,20.0,"Morticians, Undertakers, and Funeral Directors"
+39-5011.00,Barbers,0.0121171059660459,0.010004916394400156,27960.0,3.0,80.0,Barbers
+39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",0.0185013876040702,0.015276323957041192,24730.0,3.0,11.0,"Hairdressers, Hairstylists, and Cosmetologists"
+39-5091.00,"Makeup Artists, Theatrical and Performance",0.0161561412880613,0.013339888525866955,64250.0,3.0,1.0,"Makeup Artists, Theatrical and Performance"
+39-5093.00,Shampooers,0.0037784523980143,0.0031198126391140165,21640.0,2.0,79.0,Shampooers
+39-6011.00,Baggage Porters and Bellhops,0.0144623522820549,0.011941351825574474,24210.0,2.0,83.0,Baggage Porters and Bellhops
+39-6012.00,Concierges,0.0177196388320673,0.014630845479983168,30400.0,3.0,21.0,Concierges
+39-7011.00,Tour Guides and Escorts,0.0169378900600643,0.013985367002925063,26570.0,3.0,91.0,Tour Guides and Escorts
+39-7012.00,Travel Guides,0.0385662727521463,0.03184360486819852,26570.0,3.0,6.0,Travel Guides
+39-9011.00,Childcare Workers,0.028403538716107797,0.023452384666443542,23240.0,2.0,8.0,Childcare Workers
+39-9011.01,Nannies,0.0139411864340527,0.011511032840868903,23240.0,2.0,,Nannies
+39-9021.00,Personal Care Aides,0.0286641216401089,0.02366754415879633,24020.0,2.0,74.0,Personal Care Aides
+39-9031.00,Fitness Trainers and Aerobics Instructors,0.0052116584800197,0.004303189847053796,39820.0,3.0,9.0,Fitness Trainers and Aerobics Instructors
+39-9032.00,Recreation Workers,0.0054722414040207,0.004518349339406497,25060.0,4.0,0.6,Recreation Workers
+39-9041.00,Residential Advisors,0.034657528892131396,0.028616212482908063,27860.0,3.0,6.0,Residential Advisors
+41-1011.00,First-Line Supervisors of Retail Sales Workers,0.0508136701801926,0.04195610100877494,39630.0,2.0,28.0,First-Line Supervisors of Retail Sales Workers
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,0.0506833787181921,0.04184852126259858,73390.0,4.0,8.0,First-Line Supervisors of Non-Retail Sales Workers
+41-2011.00,Cashiers,0.22996443043087358,0.18987825200125227,22430.0,2.0,97.0,Cashiers
+41-2021.00,Counter and Rental Clerks,0.15452567393258698,0.12758957896514742,27290.0,2.0,97.0,Counter and Rental Clerks
+41-2022.00,Parts Salespersons,0.0470352177821785,0.03883628836966108,30430.0,2.0,98.0,Parts Salespersons
+41-2031.00,Retail Salespersons,0.1332881656265062,0.11005408033840276,24200.0,2.0,92.0,Retail Salespersons
+41-3011.00,Advertising Sales Agents,0.0699665150942654,0.05777032369669796,51740.0,4.0,54.0,Advertising Sales Agents
+41-3021.00,Insurance Sales Agents,0.0243645033940922,0.020117412534976578,50600.0,4.0,92.0,Insurance Sales Agents
+41-3031.01,"Sales Agents, Securities and Commodities",0.29550103581712217,0.24399086432795447,64120.0,4.0,,"Sales Agents, Securities and Commodities"
+41-3031.02,"Sales Agents, Financial Services",0.035439277664134496,0.029261690959966252,64120.0,3.0,,"Sales Agents, Financial Services"
+41-3031.03,Securities and Commodities Traders,0.1765449310106703,0.14577055606894976,64120.0,4.0,,Securities and Commodities Traders
+41-3041.00,Travel Agents,0.027100624096102803,0.022376587204680033,38700.0,3.0,10.0,Travel Agents
+41-3099.01,Energy Brokers,0.0173287644460657,0.014308106241454033,54550.0,4.0,,Energy Brokers
+41-4011.00,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",0.29315578950111343,0.2420544288967804,79680.0,4.0,,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products"
+41-4011.07,Solar Sales Representatives and Assessors,0.0233221716980885,0.01925677456556602,79680.0,3.0,,Solar Sales Representatives and Assessors
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",0.1272947583744832,0.10510541201429062,58510.0,4.0,85.0,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products"
+41-9011.00,Demonstrators and Product Promoters,0.08716498807833101,0.071970850191976,28960.0,2.0,51.0,Demonstrators and Product Promoters
+41-9012.00,Models,0.0059934072520227,0.004948668324111902,23770.0,1.0,98.0,Models
+41-9021.00,Real Estate Brokers,0.0614975700642333,0.05077764019523548,58210.0,4.0,97.0,Real Estate Brokers
+41-9022.00,Real Estate Sales Agents,0.1830595041106948,0.1511495433777669,48690.0,3.0,86.0,Real Estate Sales Agents
+41-9031.00,Sales Engineers,0.0974580135763698,0.08046965013990713,101420.0,4.0,0.4,Sales Engineers
+41-9041.00,Telemarketers,0.0568070774322158,0.04690476933288726,25250.0,2.0,99.0,Telemarketers
+41-9091.00,"Door-To-Door Sales Workers, News and Street Vendors, and Related Workers",0.0287944131021092,0.023775123904972516,26430.0,1.0,,"Door-To-Door Sales Workers, News and Street Vendors, and Related Workers"
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,0.3597347265833664,0.2970276791928937,55810.0,3.0,1.4,First-Line Supervisors of Office and Administrative Support Workers
+43-2011.00,"Switchboard Operators, Including Answering Service",0.1349819546325127,0.11145261703869533,29420.0,2.0,96.0,"Switchboard Operators, Including Answering Service"
+43-3011.00,Bill and Account Collectors,0.036221026436137296,0.029907169437024195,36020.0,2.0,95.0,Bill and Account Collectors
+43-3021.02,"Billing, Cost, and Rate Clerks",0.0340060715821289,0.02807831375202631,37800.0,2.0,,"Billing, Cost, and Rate Clerks"
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",0.1336790400125075,0.11037681957693167,40240.0,3.0,98.0,"Bookkeeping, Accounting, and Auditing Clerks"
+43-3041.00,Gaming Cage Workers,0.0059934072520226,0.00494866832411182,27490.0,2.0,39.0,Gaming Cage Workers
+43-3051.00,Payroll and Timekeeping Clerks,0.0135503120480514,0.011188293602340017,45050.0,2.0,97.0,Payroll and Timekeeping Clerks
+43-3061.00,Procurement Clerks,0.011465648656043301,0.009467017663518318,42670.0,3.0,98.0,Procurement Clerks
+43-3071.00,Tellers,0.0109444828080414,0.009036698678812995,29450.0,2.0,98.0,Tellers
+43-4011.00,Brokerage Clerks,0.0168075985980638,0.013877787256748712,51400.0,3.0,98.0,Brokerage Clerks
+43-4021.00,Correspondence Clerks,0.36090734974137123,0.2979958969084811,37290.0,2.0,86.0,Correspondence Clerks
+43-4031.01,Court Clerks,0.0949824757983607,0.07842563496255679,38450.0,2.0,,Court Clerks
+43-4031.02,Municipal Clerks,0.0457323031621734,0.037760490907897494,38450.0,3.0,,Municipal Clerks
+43-4031.03,License Clerks,0.0263188753240997,0.021731108727621847,38450.0,2.0,,License Clerks
+43-4041.01,Credit Authorizers,0.0109444828080415,0.009036698678813078,38750.0,3.0,,Credit Authorizers
+43-4041.02,Credit Checkers,0.0256674180140974,0.021193209996740257,38750.0,2.0,,Credit Checkers
+43-4051.00,Customer Service Representatives,0.0880770283123343,0.07272390841521027,33750.0,2.0,55.0,Customer Service Representatives
+43-4051.03,Patient Representatives,0.1181743560344488,0.09757482978194654,33750.0,4.0,,Patient Representatives
+43-4061.00,"Eligibility Interviewers, Government Programs",0.097979179424372,0.08089996912461271,46020.0,3.0,70.0,"Eligibility Interviewers, Government Programs"
+43-4071.00,File Clerks,0.0316608252661201,0.026141878320852158,31700.0,2.0,97.0,File Clerks
+43-4081.00,"Hotel, Motel, and Resort Desk Clerks",0.0220192570780834,0.018180977103802426,23700.0,2.0,94.0,"Hotel, Motel, and Resort Desk Clerks"
+43-4111.00,"Interviewers, Except Eligibility and Loan",0.0919857721723493,0.07595130080050079,34060.0,2.0,94.0,"Interviewers, Except Eligibility and Loan"
+43-4121.00,"Library Assistants, Clerical",0.0650154395382469,0.05368229334199704,26500.0,2.0,95.0,"Library Assistants, Clerical"
+43-4131.00,Loan Interviewers and Clerks,0.0317911167281206,0.026249458067028508,39890.0,3.0,92.0,Loan Interviewers and Clerks
+43-4141.00,New Accounts Clerks,0.0044299097080168,0.0036577113699957716,35800.0,2.0,99.0,New Accounts Clerks
+43-4151.00,Order Clerks,0.0142017693580538,0.01172619233322169,33460.0,2.0,98.0,Order Clerks
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",0.1180440645724483,0.0974672500357702,40390.0,3.0,90.0,"Human Resources Assistants, Except Payroll and Timekeeping"
+43-4171.00,Receptionists and Information Clerks,0.0872952795403311,0.072078429938152,29140.0,2.0,96.0,Receptionists and Information Clerks
+43-4181.00,Reservation and Transportation Ticket Agents and Travel Clerks,0.0939401441023566,0.0775649969931459,37220.0,2.0,61.0,Reservation and Transportation Ticket Agents and Travel Clerks
+43-5011.00,Cargo and Freight Agents,0.0078174877200296,0.0064547847705807345,43210.0,2.0,99.0,Cargo and Freight Agents
+43-5011.01,Freight Forwarders,0.0386965642141466,0.031951184614374704,43210.0,2.0,,Freight Forwarders
+43-5021.00,Couriers and Messengers,0.0284035387161079,0.02345238466644363,28720.0,2.0,94.0,Couriers and Messengers
+43-5031.00,"Police, Fire, and Ambulance Dispatchers",0.0423447251501607,0.03496341750731261,40660.0,2.0,49.0,"Police, Fire, and Ambulance Dispatchers"
+43-5051.00,Postal Service Clerks,0.0032572865500123,0.0026894936544086118,55280.0,2.0,95.0,Postal Service Clerks
+43-5061.00,"Production, Planning, and Expediting Clerks",0.0545921225782072,0.045075913647889196,47580.0,3.0,88.0,"Production, Planning, and Expediting Clerks"
+43-5071.00,"Shipping, Receiving, and Traffic Clerks",0.010032442574038,0.00828364045557862,33030.0,2.0,98.0,"Shipping, Receiving, and Traffic Clerks"
+43-5081.01,"Stock Clerks, Sales Floor",0.0140714778960534,0.011618612587045421,25700.0,2.0,,"Stock Clerks, Sales Floor"
+43-5081.03,"Stock Clerks- Stockroom, Warehouse, or Storage Yard",0.0091204023400344,0.007530582232344079,25700.0,2.0,,"Stock Clerks- Stockroom, Warehouse, or Storage Yard"
+43-5111.00,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",0.08312595275631561,0.06863587806050918,32310.0,2.0,95.0,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping"
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,0.19947622832275771,0.1647045913959871,59340.0,3.0,86.0,Executive Secretaries and Executive Administrative Assistants
+43-6012.00,Legal Secretaries,0.0091204023400346,0.007530582232344246,46360.0,3.0,98.0,Legal Secretaries
+43-6013.00,Medical Secretaries,0.0132897291240503,0.010973134109987232,35760.0,3.0,81.0,Medical Secretaries
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",0.2173261586168252,0.17944301662214632,36630.0,2.0,96.0,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+43-9011.00,Computer Operators,0.3919167176974891,0.32359987649845173,45840.0,3.0,78.0,Computer Operators
+43-9021.00,Data Entry Keyers,0.0212375083060805,0.0175354986267444,32170.0,2.0,99.0,Data Entry Keyers
+43-9022.00,Word Processors and Typists,0.4136753918515716,0.3415656941099015,39750.0,2.0,81.0,Word Processors and Typists
+43-9031.00,Desktop Publishers,0.15908587510260422,0.13135487008131946,42910.0,3.0,16.0,Desktop Publishers
+43-9041.01,Insurance Claims Clerks,0.0208466339200789,0.01721275938821526,39660.0,3.0,,Insurance Claims Clerks
+43-9041.02,Insurance Policy Processing Clerks,0.1504866386105713,0.12425460683368036,39660.0,2.0,,Insurance Policy Processing Clerks
+43-9051.00,"Mail Clerks and Mail Machine Operators, Except Postal Service",0.0080780706440306,0.006669944262933436,30430.0,2.0,94.0,"Mail Clerks and Mail Machine Operators, Except Postal Service"
+43-9061.00,"Office Clerks, General",0.3336764341832677,0.2755117299576246,32730.0,2.0,96.0,"Office Clerks, General"
+43-9071.00,"Office Machine Operators, Except Computer",0.0427355995361623,0.03528615674584175,32790.0,2.0,92.0,"Office Machine Operators, Except Computer"
+43-9081.00,Proofreaders and Copy Markers,0.0351786947401335,0.029046531467613552,39140.0,4.0,84.0,Proofreaders and Copy Markers
+43-9111.00,Statistical Assistants,0.4286589099816287,0.3539373649201816,48330.0,4.0,66.0,Statistical Assistants
+43-9111.01,Bioinformatics Technicians,2.9061510599210427,2.3995662384634198,48330.0,4.0,,Bioinformatics Technicians
+45-1011.07,First-Line Supervisors of Agricultural Crop and Horticultural Workers,0.004429909708016801,0.003657711369995772,46960.0,3.0,,First-Line Supervisors of Agricultural Crop and Horticultural Workers
+45-2011.00,Agricultural Inspectors,0.0207163424580786,0.01710517964203908,44140.0,2.0,94.0,Agricultural Inspectors
+45-2021.00,Animal Breeders,0.0046904926320178,0.003872870862348474,37060.0,2.0,95.0,Animal Breeders
+45-2092.01,Nursery Workers,0.0393480215241495,0.03248908334525678,24320.0,2.0,,Nursery Workers
+45-2092.02,"Farmworkers and Laborers, Crop",0.0046904926320178,0.003872870862348474,24320.0,1.0,,"Farmworkers and Laborers, Crop"
+47-1011.00,First-Line Supervisors of Construction Trades and Extraction Workers,0.027621789944104802,0.02280690618938544,65230.0,3.0,17.0,First-Line Supervisors of Construction Trades and Extraction Workers
+47-1011.03,Solar Energy Installation Managers,0.010162734036038502,0.008391220201754972,65230.0,3.0,,Solar Energy Installation Managers
+47-2031.01,Construction Carpenters,0.0127685632760484,0.010542815125281909,46590.0,2.0,,Construction Carpenters
+47-2044.00,Tile and Marble Setters,0.0112050657320424,0.009251858171165698,41840.0,2.0,75.0,Tile and Marble Setters
+47-2051.00,Cement Masons and Concrete Finishers,0.0280126643301064,0.023129645427914573,43000.0,1.0,94.0,Cement Masons and Concrete Finishers
+47-2053.00,Terrazzo Workers and Finishers,0.0031269950880118,0.002581913908232261,42500.0,2.0,88.0,Terrazzo Workers and Finishers
+47-2073.00,Operating Engineers and Other Construction Equipment Operators,0.0029967036260113,0.00247433416205591,47810.0,2.0,95.0,Operating Engineers and Other Construction Equipment Operators
+47-2081.00,Drywall and Ceiling Tile Installers,0.0156349754400593,0.01290956954116155,43730.0,2.0,79.0,Drywall and Ceiling Tile Installers
+47-2082.00,Tapers,0.0032572865500123,0.0026894936544086118,55080.0,2.0,62.0,Tapers
+47-2111.00,Electricians,0.0134200205860508,0.011080713856163583,55190.0,3.0,15.0,Electricians
+47-2121.00,Glaziers,0.0088598194160335,0.007315422739991461,43550.0,2.0,73.0,Glaziers
+47-2141.00,"Painters, Construction and Maintenance",0.0091204023400346,0.007530582232344246,38940.0,2.0,75.0,"Painters, Construction and Maintenance"
+47-2152.01,Pipe Fitters and Steamfitters,0.0306184935701162,0.025281240351441428,53910.0,3.0,,Pipe Fitters and Steamfitters
+47-2152.02,Plumbers,0.0311396594181181,0.025711559336146748,53910.0,3.0,,Plumbers
+47-2211.00,Sheet Metal Workers,0.0273612070201039,0.022591746697032816,48460.0,2.0,82.0,Sheet Metal Workers
+47-2231.00,Solar Photovoltaic Installers,0.0793475003583011,0.065516065421395,42680.0,2.0,,Solar Photovoltaic Installers
+47-3011.00,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",0.0046904926320178,0.003872870862348474,33380.0,2.0,,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters"
+47-4011.00,Construction and Building Inspectors,0.0547224140402078,0.04518349339406563,59700.0,3.0,63.0,Construction and Building Inspectors
+47-4041.00,Hazardous Materials Removal Workers,0.0045602011700173,0.003765291116172123,42030.0,3.0,53.0,Hazardous Materials Removal Workers
+47-4071.00,Septic Tank Servicers and Sewer Pipe Cleaners,0.0026058292400099,0.0021515949235269387,38970.0,1.0,83.0,Septic Tank Servicers and Sewer Pipe Cleaners
+47-4099.03,Weatherization Installers and Technicians,0.0171984729840653,0.014200526495277765,38860.0,2.0,,Weatherization Installers and Technicians
+47-5013.00,"Service Unit Operators, Oil, Gas, and Mining",0.0216283826920821,0.017858237865273536,47860.0,2.0,93.0,"Service Unit Operators, Oil, Gas, and Mining"
+49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",0.029185287488110702,0.02409786314350157,66140.0,3.0,0.3,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+49-2011.00,"Computer, Automated Teller, and Office Machine Repairers",0.2016911831767661,0.16653344708098494,38480.0,3.0,74.0,"Computer, Automated Teller, and Office Machine Repairers"
+49-2021.01,Radio Mechanics,0.0028664121640108,0.0023667544158795586,54890.0,3.0,,Radio Mechanics
+49-2022.00,"Telecommunications Equipment Installers and Repairers, Except Line Installers",0.0376542325181429,0.03109054664496414,56100.0,3.0,36.0,"Telecommunications Equipment Installers and Repairers, Except Line Installers"
+49-2091.00,Avionics Technicians,0.0072963218720276,0.00602446578587533,64140.0,3.0,70.0,Avionics Technicians
+49-2092.00,"Electric Motor, Power Tool, and Related Repairers",0.0440385141561672,0.03636195420760518,42840.0,3.0,76.0,"Electric Motor, Power Tool, and Related Repairers"
+49-2093.00,"Electrical and Electronics Installers and Repairers, Transportation Equipment",0.012638271814048,0.010435235379105642,60340.0,3.0,91.0,"Electrical and Electronics Installers and Repairers, Transportation Equipment"
+49-2094.00,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",0.0340060715821292,0.028078313752026553,58110.0,3.0,,"Electrical and Electronics Repairers, Commercial and Industrial Equipment"
+49-2095.00,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",0.0115959401180439,0.00957459740969475,80200.0,3.0,,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay"
+49-2096.00,"Electronic Equipment Installers and Repairers, Motor Vehicles",0.0024755377780094,0.002044015177350588,35590.0,3.0,61.0,"Electronic Equipment Installers and Repairers, Motor Vehicles"
+49-2097.00,Electronic Home Entertainment Equipment Installers and Repairers,0.0459928860861745,0.037975650400250284,38160.0,3.0,65.0,Electronic Home Entertainment Equipment Installers and Repairers
+49-2098.00,Security and Fire Alarm Systems Installers,0.0340060715821291,0.028078313752026476,47190.0,3.0,82.0,Security and Fire Alarm Systems Installers
+49-3011.00,Aircraft Mechanics and Service Technicians,0.0119868145040455,0.009897336648223886,62920.0,3.0,71.0,Aircraft Mechanics and Service Technicians
+49-3023.01,Automotive Master Mechanics,0.0113353571940429,0.00935943791734205,40710.0,3.0,,Automotive Master Mechanics
+49-3031.00,Bus and Truck Mechanics and Diesel Engine Specialists,0.0402600617581529,0.03324214156849116,47350.0,3.0,73.0,Bus and Truck Mechanics and Diesel Engine Specialists
+49-3042.00,"Mobile Heavy Equipment Mechanics, Except Engines",0.0067751560240257,0.005594146801170008,51920.0,3.0,40.0,"Mobile Heavy Equipment Mechanics, Except Engines"
+49-3052.00,Motorcycle Mechanics,0.0019543719300074,0.0016136961926451836,36790.0,3.0,79.0,Motorcycle Mechanics
+49-3092.00,Recreational Vehicle Service Technicians,0.0024755377780094,0.002044015177350588,38160.0,2.0,59.0,Recreational Vehicle Service Technicians
+49-9012.00,"Control and Valve Installers and Repairers, Except Mechanical Door",0.0046904926320176996,0.003872870862348391,56070.0,3.0,63.0,"Control and Valve Installers and Repairers, Except Mechanical Door"
+49-9021.01,Heating and Air Conditioning Mechanics and Installers,0.0126382718140479,0.010435235379105559,47610.0,3.0,,Heating and Air Conditioning Mechanics and Installers
+49-9021.02,Refrigeration Mechanics and Installers,0.0062539901760237,0.005163827816464604,47610.0,3.0,,Refrigeration Mechanics and Installers
+49-9031.00,Home Appliance Repairers,0.006644864562025199,0.005486567054993657,39270.0,2.0,72.0,Home Appliance Repairers
+49-9041.00,Industrial Machinery Mechanics,0.0290549960261103,0.023990283397325302,52340.0,3.0,67.0,Industrial Machinery Mechanics
+49-9044.00,Millwrights,0.0029967036260113,0.00247433416205591,55060.0,2.0,59.0,Millwrights
+49-9051.00,Electrical Power-Line Installers and Repairers,0.0023452463160089,0.001936435431174237,70910.0,3.0,10.0,Electrical Power-Line Installers and Repairers
+49-9052.00,Telecommunications Line Installers and Repairers,0.0022149548540084,0.0018288556849978858,58280.0,2.0,49.0,Telecommunications Line Installers and Repairers
+49-9061.00,Camera and Photographic Equipment Repairers,0.0371330666701409,0.030660227660258735,40620.0,3.0,97.0,Camera and Photographic Equipment Repairers
+49-9062.00,Medical Equipment Repairers,0.0248856692420944,0.020547731519682148,49210.0,3.0,27.0,Medical Equipment Repairers
+49-9063.00,Musical Instrument Repairers and Tuners,0.0032572865500123,0.0026894936544086118,36330.0,3.0,91.0,Musical Instrument Repairers and Tuners
+49-9064.00,Watch Repairers,0.0023452463160089,0.001936435431174237,39910.0,3.0,99.0,Watch Repairers
+49-9071.00,"Maintenance and Repair Workers, General",0.0337454886581281,0.02786315425967377,38300.0,3.0,64.0,"Maintenance and Repair Workers, General"
+49-9092.00,Commercial Divers,0.0059934072520227,0.004948668324111902,49140.0,3.0,18.0,Commercial Divers
+49-9098.00,"Helpers--Installation, Maintenance, and Repair Workers",0.0042996182460163,0.0035501316238194204,29450.0,2.0,79.0,"Helpers--Installation, Maintenance, and Repair Workers"
+49-9099.01,Geothermal Technicians,0.0022149548540084,0.0018288556849978858,39320.0,2.0,,Geothermal Technicians
+51-1011.00,First-Line Supervisors of Production and Operating Workers,0.0027361207020103,0.0022591746697032075,60420.0,2.0,1.6,First-Line Supervisors of Production and Operating Workers
+51-2011.00,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",0.0183710961420697,0.015168744210864843,53340.0,2.0,79.0,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers"
+51-2022.00,Electrical and Electronic Equipment Assemblers,0.0091204023400345,0.007530582232344163,33690.0,2.0,95.0,Electrical and Electronic Equipment Assemblers
+51-2023.00,Electromechanical Equipment Assemblers,0.0054722414040207,0.004518349339406497,33690.0,2.0,97.0,Electromechanical Equipment Assemblers
+51-2031.00,Engine and Other Machine Assemblers,0.0410418105301559,0.03388762004554927,44380.0,2.0,82.0,Engine and Other Machine Assemblers
+51-2093.00,Timing Device Assemblers and Adjusters,0.0084689450300321,0.00699268350146249,34650.0,2.0,98.0,Timing Device Assemblers and Adjusters
+51-3011.00,Bakers,0.0514651274901952,0.042493999739656785,26520.0,2.0,89.0,Bakers
+51-3092.00,Food Batchmakers,0.13120350223449828,0.10833280439958122,29720.0,2.0,70.0,Food Batchmakers
+51-3093.00,Food Cooking Machine Operators and Tenders,0.0022149548540084,0.0018288556849978858,30120.0,2.0,61.0,Food Cooking Machine Operators and Tenders
+51-4011.00,"Computer-Controlled Machine Tool Operators, Metal and Plastic",0.0926372294823518,0.07648919953138257,40070.0,3.0,86.0,"Computer-Controlled Machine Tool Operators, Metal and Plastic"
+51-4012.00,"Computer Numerically Controlled Machine Tool Programmers, Metal and Plastic",1.0592695860640249,0.8746233364137012,53190.0,3.0,,"Computer Numerically Controlled Machine Tool Programmers, Metal and Plastic"
+51-4032.00,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0.0019543719300074,0.0016136961926451836,38020.0,2.0,,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+51-4041.00,Machinists,0.0548527055022083,0.045291073140241986,43630.0,3.0,65.0,Machinists
+51-4062.00,"Patternmakers, Metal and Plastic",0.012377688890047,0.010220075886752939,45840.0,3.0,90.0,"Patternmakers, Metal and Plastic"
+51-4072.00,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",0.0027361207020103,0.0022591746697032075,31480.0,2.0,,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic"
+51-4081.00,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",0.1089236622324139,0.0899366678034261,35390.0,2.0,,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+51-4111.00,Tool and Die Makers,0.0841682844523198,0.06949651602992016,52750.0,3.0,84.0,Tool and Die Makers
+51-4121.06,"Welders, Cutters, and Welder Fitters",0.0036481609360138,0.003012232892937665,41380.0,3.0,,"Welders, Cutters, and Welder Fitters"
+51-4192.00,"Layout Workers, Metal and Plastic",0.0029967036260113,0.00247433416205591,47900.0,2.0,84.0,"Layout Workers, Metal and Plastic"
+51-4193.00,"Plating and Coating Machine Setters, Operators, and Tenders, Metal and Plastic",0.0019543719300074,0.0016136961926451836,32420.0,2.0,,"Plating and Coating Machine Setters, Operators, and Tenders, Metal and Plastic"
+51-5111.00,Prepress Technicians and Workers,0.0535497908822033,0.04421527567847848,40410.0,3.0,97.0,Prepress Technicians and Workers
+51-6011.00,Laundry and Dry-Cleaning Workers,0.0028664121640108,0.0023667544158795586,23210.0,1.0,71.0,Laundry and Dry-Cleaning Workers
+51-6052.00,"Tailors, Dressmakers, and Custom Sewers",0.078435460124298,0.06476300719816087,31000.0,3.0,84.0,"Tailors, Dressmakers, and Custom Sewers"
+51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,0.013810894972052401,0.01140345309469272,28780.0,2.0,97.0,Textile Bleaching and Dyeing Machine Operators and Tenders
+51-6062.00,"Textile Cutting Machine Setters, Operators, and Tenders",0.0775234198902945,0.06400994897492641,28220.0,2.0,95.0,"Textile Cutting Machine Setters, Operators, and Tenders"
+51-6063.00,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",0.0775234198902945,0.06400994897492641,29160.0,2.0,73.0,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders"
+51-6093.00,Upholsterers,0.0036481609360138,0.003012232892937665,34480.0,2.0,39.0,Upholsterers
+51-7011.00,Cabinetmakers and Bench Carpenters,0.0087295279540331,0.0072078429938151915,34740.0,2.0,92.0,Cabinetmakers and Bench Carpenters
+51-7031.00,"Model Makers, Wood",0.0117262315800445,0.009682177155871184,53100.0,3.0,96.0,"Model Makers, Wood"
+51-7032.00,"Patternmakers, Wood",0.4558898255397323,0.3764215318710382,60940.0,3.0,91.0,"Patternmakers, Wood"
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",0.0048207840940183,0.003980450608524825,29500.0,2.0,86.0,"Sawing Machine Setters, Operators, and Tenders, Wood"
+51-8011.00,Nuclear Power Reactor Operators,0.0036481609360138,0.003012232892937665,94350.0,3.0,95.0,Nuclear Power Reactor Operators
+51-8012.00,Power Distributors and Dispatchers,0.034136363044129404,0.028185893498202667,86410.0,3.0,64.0,Power Distributors and Dispatchers
+51-8013.00,Power Plant Operators,0.0243645033940925,0.020117412534976828,79610.0,2.0,85.0,Power Plant Operators
+51-8021.00,Stationary Engineers and Boiler Operators,0.0045602011700173,0.003765291116172123,60440.0,3.0,89.0,Stationary Engineers and Boiler Operators
+51-8091.00,Chemical Plant and System Operators,0.0085992364920325,0.0071002632476387575,62060.0,2.0,85.0,Chemical Plant and System Operators
+51-8092.00,Gas Plant Operators,0.0036481609360138,0.003012232892937665,71070.0,3.0,78.0,Gas Plant Operators
+51-8093.00,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",0.034006071582129,0.02807831375202639,70860.0,2.0,71.0,"Petroleum Pump System Operators, Refinery Operators, and Gaugers"
+51-8099.01,Biofuels Processing Technicians,0.0033875780120128,0.002797073400584963,57100.0,2.0,,Biofuels Processing Technicians
+51-8099.02,Methane/Landfill Gas Generation System Technicians,0.0294458704121118,0.02431302263585435,57100.0,,,Methane/Landfill Gas Generation System Technicians
+51-9011.00,Chemical Equipment Operators and Tenders,0.0057328243280217,0.0047335088317592006,48770.0,2.0,76.0,Chemical Equipment Operators and Tenders
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",0.0058631157900222,0.0048410885779355504,37210.0,2.0,83.0,"Mixing and Blending Machine Setters, Operators, and Tenders"
+51-9032.00,"Cutting and Slicing Machine Setters, Operators, and Tenders",0.0300973277221143,0.02485092136673611,34620.0,2.0,86.0,"Cutting and Slicing Machine Setters, Operators, and Tenders"
+51-9051.00,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",0.0029967036260113,0.00247433416205591,39160.0,2.0,37.0,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders"
+51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",0.18214746387669198,0.15039648515453302,38250.0,2.0,98.0,"Inspectors, Testers, Sorters, Samplers, and Weighers"
+51-9071.01,Jewelers,0.0205860509960781,0.016997599895862726,39440.0,3.0,,Jewelers
+51-9071.07,Precious Metal Workers,0.015765266902059802,0.013017149287337904,39440.0,3.0,,Precious Metal Workers
+51-9081.00,Dental Laboratory Technicians,0.0031269950880118,0.002581913908232261,40440.0,2.0,97.0,Dental Laboratory Technicians
+51-9082.00,Medical Appliance Technicians,0.0045602011700173,0.003765291116172123,39190.0,3.0,45.0,Medical Appliance Technicians
+51-9083.00,Ophthalmic Laboratory Technicians,0.0071660304100272,0.005916886039699061,31830.0,2.0,97.0,Ophthalmic Laboratory Technicians
+51-9121.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",0.0020846633920079,0.0017212759388215348,34800.0,2.0,,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders"
+51-9151.00,Photographic Process Workers and Processing Machine Operators,0.011335357194043,0.00935943791734213,29180.0,2.0,99.0,Photographic Process Workers and Processing Machine Operators
+51-9192.00,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",0.0027361207020103,0.0022591746697032075,30790.0,2.0,,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders"
+51-9194.00,Etchers and Engravers,0.0069054474860262,0.005701726547346359,31330.0,2.0,98.0,Etchers and Engravers
+51-9195.07,Molding and Casting Workers,0.0575888262042187,0.04755024780994528,33340.0,2.0,,Molding and Casting Workers
+51-9198.00,Helpers--Production Workers,0.0066448645620251,0.005486567054993575,27730.0,2.0,66.0,Helpers--Production Workers
+53-1021.00,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",0.0373936495941418,0.030875387152611355,55470.0,2.0,,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand"
+53-1021.01,Recycling Coordinators,0.0088598194160335,0.007315422739991461,55470.0,2.0,,Recycling Coordinators
+53-1031.00,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,0.015634975440059,0.012909569541161302,55470.0,2.0,,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators
+53-2011.00,"Airline Pilots, Copilots, and Flight Engineers",0.0078174877200297,0.006454784770580818,140340.0,4.0,18.0,"Airline Pilots, Copilots, and Flight Engineers"
+53-2012.00,Commercial Pilots,0.009902151112037601,0.008176060709402353,82240.0,3.0,55.0,Commercial Pilots
+53-2021.00,Air Traffic Controllers,0.0169378900600642,0.01398536700292498,124540.0,3.0,11.0,Air Traffic Controllers
+53-2022.00,Airfield Operations Specialists,0.0101627340360385,0.008391220201754972,52200.0,3.0,71.0,Airfield Operations Specialists
+53-2031.00,Flight Attendants,0.0036481609360138,0.003012232892937665,56000.0,3.0,35.0,Flight Attendants
+53-3022.00,"Bus Drivers, School or Special Client",0.0095112767260361,0.007853321470873299,32420.0,2.0,89.0,"Bus Drivers, School or Special Client"
+53-3031.00,Driver/Sales Workers,0.0169378900600643,0.013985367002925063,24700.0,2.0,98.0,Driver/Sales Workers
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,0.0297064533361127,0.024528182128206972,43680.0,2.0,79.0,Heavy and Tractor-Trailer Truck Drivers
+53-3041.00,Taxi Drivers and Chauffeurs,0.007426613334028101,0.006132045532051681,25980.0,2.0,89.0,Taxi Drivers and Chauffeurs
+53-4011.00,Locomotive Engineers,0.0053419499420202,0.004410769593230147,62100.0,2.0,96.0,Locomotive Engineers
+53-4013.00,"Rail Yard Engineers, Dinkey Operators, and Hostlers",0.0079477791820302,0.0065623645167571685,52630.0,2.0,91.0,"Rail Yard Engineers, Dinkey Operators, and Hostlers"
+53-4021.00,"Railroad Brake, Signal, and Switch Operators",0.0070357389480267,0.005809306293522711,57260.0,2.0,83.0,"Railroad Brake, Signal, and Switch Operators"
+53-4041.00,Subway and Streetcar Operators,0.0083386535680316,0.006885103755286139,68170.0,2.0,86.0,Subway and Streetcar Operators
+53-5021.01,Ship and Boat Captains,0.0036481609360138,0.003012232892937665,69180.0,3.0,,Ship and Boat Captains
+53-6021.00,Parking Lot Attendants,0.0056025328660211995,0.004625929085582848,23870.0,2.0,87.0,Parking Lot Attendants
+53-6031.00,Automotive and Watercraft Service Attendants,0.017849930294067798,0.014738425226159518,24200.0,2.0,83.0,Automotive and Watercraft Service Attendants
+53-6041.00,Traffic Technicians,0.0076871962580291,0.006347205024404383,46570.0,3.0,90.0,Traffic Technicians
+53-6061.00,"Transportation Attendants, Except Flight Attendants",0.0080780706440306,0.006669944262933436,26760.0,2.0,75.0,"Transportation Attendants, Except Flight Attendants"
+53-7011.00,Conveyor Operators and Tenders,0.0185013876040701,0.015276323957041111,32980.0,1.0,93.0,Conveyor Operators and Tenders
+53-7032.00,Excavating and Loading Machine and Dragline Operators,0.0156349754400593,0.01290956954116155,44270.0,2.0,94.0,Excavating and Loading Machine and Dragline Operators
+53-7033.00,"Loading Machine Operators, Underground Mining",0.0033875780120128,0.002797073400584963,51160.0,2.0,50.0,"Loading Machine Operators, Underground Mining"
+53-7061.00,Cleaners of Vehicles and Equipment,0.0024755377780094,0.002044015177350588,24530.0,2.0,37.0,Cleaners of Vehicles and Equipment
+53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",0.0028664121640108,0.0023667544158795586,28260.0,2.0,85.0,"Laborers and Freight, Stock, and Material Movers, Hand"
+53-7072.00,"Pump Operators, Except Wellhead Pumpers",0.0019543719300074,0.0016136961926451836,44380.0,2.0,90.0,"Pump Operators, Except Wellhead Pumpers"
